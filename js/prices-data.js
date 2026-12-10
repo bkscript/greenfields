@@ -1,7 +1,7 @@
 window.MB = window.MB || {};
 
 MB.PRICE_DATE = "2026-12-03";
-MB.LAST_UPDATED_DATE = "2026-12-09";
+MB.LAST_UPDATED_DATE = "2026-12-10";
 MB.BULLION = {
   source: "IBJA",
   sourceUrl: "https://www.ibjarates.com/",
