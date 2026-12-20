@@ -269,7 +269,7 @@ MB.prices = [
   { mandi: "gorakhpur", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gorakhpur", crop: "chana", min: null, modal: 6766, max: null, vs: -1104, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gorakhpur", crop: "dhan", min: 2200, modal: 2200, max: 2200, vs: 0, arrivals: "med", date: "2026-11-19", fresh: false },
-  { mandi: "gorakhpur", crop: "gehun", min: 2780, modal: 2785, max: 2790, vs: 0, arrivals: "med", date: "2026-11-20", fresh: false },
+  { mandi: "gorakhpur", crop: "gehun", min: 2500, modal: 2500, max: 2500, vs: 0, arrivals: "med", date: "2026-12-20", fresh: true },
   { mandi: "gorakhpur", crop: "haldi", min: 18316, modal: 18316, max: 18316, vs: 0, arrivals: "med", date: "2026-09-17", fresh: false },
   { mandi: "gorakhpur", crop: "hara-dhaniya", min: 13000, modal: 13000, max: 13000, vs: 0, arrivals: "med", date: "2026-11-20", fresh: false },
   { mandi: "gorakhpur", crop: "hara-matar", min: 6800, modal: 6800, max: 6800, vs: 0, arrivals: "med", date: "2026-09-30", fresh: false },
@@ -514,7 +514,7 @@ MB.prices = [
   { mandi: "kota", crop: "til", min: 12500, modal: 12500, max: 12500, vs: 0, arrivals: "low", date: "2026-12-17", fresh: false },
   { mandi: "kota", crop: "urad", min: 7800, modal: 7800, max: 7800, vs: 0, arrivals: "med", date: "2026-12-17", fresh: false },
   { mandi: "lucknow", crop: "aalu", min: 700, modal: 700, max: 700, vs: 0, arrivals: "med", date: "2026-11-06", fresh: false },
-  { mandi: "lucknow", crop: "adrak", min: 4000, modal: 4000, max: 4000, vs: 0, arrivals: "med", date: "2026-12-17", fresh: false },
+  { mandi: "lucknow", crop: "adrak", min: 4000, modal: 4000, max: 4000, vs: 0, arrivals: "med", date: "2026-12-20", fresh: true },
   { mandi: "lucknow", crop: "alsi", min: 11500, modal: 11500, max: 11500, vs: 0, arrivals: "med", date: "2026-09-18", fresh: false },
   { mandi: "lucknow", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "lucknow", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -39245,6 +39245,26 @@ MB.priceHistory = {
     },
     {
       "arrivals": "med",
+      "crop": "gehun",
+      "date": "2026-12-20",
+      "mandi": "gorakhpur",
+      "max": 2500,
+      "min": 2500,
+      "modal": 2500,
+      "vs": 0
+    },
+    {
+      "crop": "gehun",
+      "date": "2026-12-20",
+      "grade": "FAQ",
+      "mandi": "gorakhpur",
+      "max": 2500,
+      "min": 2500,
+      "modal": 2500,
+      "variety": "Dara"
+    },
+    {
+      "arrivals": "med",
       "crop": "adrak",
       "date": "2026-12-20",
       "mandi": "jalore",
@@ -39451,6 +39471,26 @@ MB.priceHistory = {
       "max": 2100,
       "min": 2100,
       "modal": 2100,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "adrak",
+      "date": "2026-12-20",
+      "mandi": "lucknow",
+      "max": 4000,
+      "min": 4000,
+      "modal": 4000,
+      "vs": 0
+    },
+    {
+      "crop": "adrak",
+      "date": "2026-12-20",
+      "grade": "FAQ",
+      "mandi": "lucknow",
+      "max": 4000,
+      "min": 4000,
+      "modal": 4000,
       "variety": "Other"
     },
     {
@@ -42619,13 +42659,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "gehun",
-    "date": "2026-11-20",
-    "fresh": false,
+    "date": "2026-12-20",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "gorakhpur",
-    "max": 2790,
-    "min": 2780,
-    "modal": 2785,
+    "max": 2500,
+    "min": 2500,
+    "modal": 2500,
     "variety": "Dara"
   },
   {
@@ -46029,8 +46069,8 @@ MB.varietyPrices = [
   },
   {
     "crop": "adrak",
-    "date": "2026-12-17",
-    "fresh": false,
+    "date": "2026-12-20",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "lucknow",
     "max": 4000,
@@ -53544,8 +53584,8 @@ MB.cropModalHistory = {
     },
     {
       "date": "2026-12-20",
-      "mandis": 2,
-      "modal": 4356
+      "mandis": 3,
+      "modal": 4000
     }
   ],
   "alsi": [
@@ -54116,8 +54156,8 @@ MB.cropModalHistory = {
     },
     {
       "date": "2026-12-20",
-      "mandis": 2,
-      "modal": 2551
+      "mandis": 3,
+      "modal": 2500
     }
   ],
   "gwar": [
