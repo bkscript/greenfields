@@ -1,7 +1,7 @@
 window.MB = window.MB || {};
 
-MB.PRICE_DATE = "2026-12-25";
-MB.LAST_UPDATED_DATE = "2026-12-25";
+MB.PRICE_DATE = "2026-12-26";
+MB.LAST_UPDATED_DATE = "2026-12-26";
 MB.BULLION = {
   source: "IBJA",
   sourceUrl: "https://www.ibjarates.com/",
@@ -67,47 +67,47 @@ MB.prices = [
   { mandi: "aligarh", crop: "rice", min: 4200, modal: 4200, max: 4200, vs: 0, arrivals: "med", date: "2026-09-29", fresh: false },
   { mandi: "aligarh", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "aligarh", crop: "tamatar", min: 1500, modal: 1500, max: 1500, vs: 0, arrivals: "med", date: "2026-11-20", fresh: false },
-  { mandi: "amreli", crop: "arandi", min: 5050, modal: 7450, max: 7575, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "amreli", crop: "arandi", min: 5050, modal: 7450, max: 7575, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "amreli", crop: "arhar", min: 5975, modal: 7775, max: 8750, vs: 0, arrivals: "med", date: "2026-12-21", fresh: false },
-  { mandi: "amreli", crop: "bajra", min: 3075, modal: 3075, max: 3075, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "amreli", crop: "bajra", min: 3075, modal: 3075, max: 3075, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "amreli", crop: "chana", min: 6425, modal: 7300, max: 7400, vs: 0, arrivals: "med", date: "2026-12-16", fresh: false },
-  { mandi: "amreli", crop: "gehun", min: 2750, modal: 3025, max: 3150, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "amreli", crop: "gehun", min: 2750, modal: 3025, max: 3150, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "amreli", crop: "jeera", min: 4050, modal: 22450, max: 23150, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "amreli", crop: "jowar", min: 3150, modal: 6500, max: 6625, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "amreli", crop: "kapas", min: 6225, modal: 9775, max: 9975, vs: 0, arrivals: "high", date: "2026-12-25", fresh: true },
-  { mandi: "amreli", crop: "makka", min: 2600, modal: 2900, max: 3100, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "amreli", crop: "methi", min: 5350, modal: 6700, max: 6705, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
+  { mandi: "amreli", crop: "jowar", min: 5850, modal: 6000, max: 6000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "amreli", crop: "kapas", min: 6250, modal: 9750, max: 9950, vs: 0, arrivals: "high", date: "2026-12-26", fresh: true },
+  { mandi: "amreli", crop: "makka", min: 2600, modal: 2900, max: 3100, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "amreli", crop: "methi", min: 5000, modal: 6625, max: 7250, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "amreli", crop: "moong", min: 4400, modal: 4700, max: 7100, vs: 0, arrivals: "med", date: "2026-11-19", fresh: false },
-  { mandi: "amreli", crop: "moongphali", min: 5850, modal: 7475, max: 8000, vs: 0, arrivals: "high", date: "2026-12-25", fresh: true },
+  { mandi: "amreli", crop: "moongphali", min: 7000, modal: 9200, max: 9575, vs: 0, arrivals: "high", date: "2026-12-26", fresh: true },
   { mandi: "amreli", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "amreli", crop: "soyabean", min: 4000, modal: 7250, max: 7275, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "amreli", crop: "til", min: 11900, modal: 16775, max: 19175, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "amreli", crop: "urad", min: 5625, modal: 8600, max: 8925, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "anupgarh", crop: "bajra", min: 2690, modal: 2690, max: 2690, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "amreli", crop: "soyabean", min: 6275, modal: 7150, max: 7300, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "amreli", crop: "til", min: 10750, modal: 15000, max: 16025, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "amreli", crop: "urad", min: 5625, modal: 8600, max: 8925, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "anupgarh", crop: "bajra", min: 2690, modal: 2690, max: 2690, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "anupgarh", crop: "chana", min: null, modal: 6766, max: null, vs: -1104, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "anupgarh", crop: "gehun", min: 2700, modal: 2700, max: 2700, vs: 0, arrivals: "med", date: "2026-12-16", fresh: false },
-  { mandi: "anupgarh", crop: "gwar", min: 7525, modal: 7525, max: 7525, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "anupgarh", crop: "kapas", min: 8951, modal: 8951, max: 8951, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "anupgarh", crop: "moong", min: 8111, modal: 8111, max: 8111, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "anupgarh", crop: "sarson", min: 8118, modal: 8118, max: 8118, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "baran", crop: "aalu", min: 500, modal: 600, max: 700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "anupgarh", crop: "gwar", min: 7525, modal: 7525, max: 7525, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "anupgarh", crop: "kapas", min: 8951, modal: 8951, max: 8951, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "anupgarh", crop: "moong", min: 8111, modal: 8111, max: 8111, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "anupgarh", crop: "sarson", min: 8118, modal: 8118, max: 8118, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "baran", crop: "aalu", min: 500, modal: 600, max: 700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "baran", crop: "alsi", min: 9300, modal: 9300, max: 9300, vs: 0, arrivals: "med", date: "2026-12-18", fresh: false },
   { mandi: "baran", crop: "bajra", min: 2599, modal: 2599, max: 2599, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "baran", crop: "chana", min: 6400, modal: 6800, max: 6999, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "baran", crop: "chana", min: 6400, modal: 6800, max: 6999, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "baran", crop: "dhan", min: 4178, modal: 4621, max: 4916, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "baran", crop: "dhaniya", min: 9301, modal: 11231, max: 11501, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "baran", crop: "dhaniya", min: 9301, modal: 11231, max: 11501, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "baran", crop: "gehun", min: 2631, modal: 2815, max: 2991, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "baran", crop: "jau", min: null, modal: 2764, max: null, vs: -42, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "baran", crop: "lahsun", min: 5050, modal: 10100, max: 16110, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "baran", crop: "makka", min: 2410, modal: 2620, max: 2670, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "baran", crop: "lahsun", min: 5050, modal: 10100, max: 16110, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "baran", crop: "makka", min: 2410, modal: 2620, max: 2670, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "baran", crop: "methi", min: 6400, modal: 6400, max: 6400, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "baran", crop: "moong", min: 5500, modal: 5500, max: 5500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "baran", crop: "pyaz", min: 600, modal: 800, max: 1200, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "baran", crop: "sarson", min: 7891, modal: 8100, max: 8425, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "baran", crop: "soyabean", min: 6300, modal: 7300, max: 7381, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "baran", crop: "tamatar", min: 300, modal: 400, max: 600, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "baran", crop: "til", min: 11000, modal: 11900, max: 12700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "baran", crop: "urad", min: 6765, modal: 7250, max: 7700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "baran", crop: "pyaz", min: 600, modal: 800, max: 1200, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "baran", crop: "sarson", min: 7891, modal: 8100, max: 8425, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "baran", crop: "soyabean", min: 6300, modal: 7300, max: 7381, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "baran", crop: "tamatar", min: 300, modal: 400, max: 600, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "baran", crop: "til", min: 11000, modal: 11900, max: 12700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "baran", crop: "urad", min: 6765, modal: 7250, max: 7700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "bareilly", crop: "aalu", min: 600, modal: 600, max: 600, vs: 0, arrivals: "med", date: "2026-11-20", fresh: false },
   { mandi: "bareilly", crop: "adrak", min: 4500, modal: 4500, max: 4500, vs: 0, arrivals: "med", date: "2026-10-05", fresh: false },
   { mandi: "bareilly", crop: "alsi", min: 12557, modal: 12557, max: 12557, vs: 0, arrivals: "med", date: "2026-10-03", fresh: false },
@@ -118,14 +118,14 @@ MB.prices = [
   { mandi: "bareilly", crop: "haldi", min: 12000, modal: 12000, max: 12000, vs: 0, arrivals: "med", date: "2026-10-17", fresh: false },
   { mandi: "bareilly", crop: "hara-dhaniya", min: 8000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-11-04", fresh: false },
   { mandi: "bareilly", crop: "hara-matar", min: 6000, modal: 6000, max: 6000, vs: 0, arrivals: "med", date: "2026-09-11", fresh: false },
-  { mandi: "bareilly", crop: "hari-mirch", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "bareilly", crop: "hari-mirch", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "bareilly", crop: "jau", min: null, modal: 2764, max: null, vs: -42, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "bareilly", crop: "lahsun", min: 5400, modal: 5400, max: 5400, vs: 0, arrivals: "med", date: "2026-10-17", fresh: false },
   { mandi: "bareilly", crop: "makka", min: null, modal: 2313, max: null, vs: -171, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "bareilly", crop: "methi", min: 7235, modal: 8815, max: 9146, vs: 0, arrivals: "med", date: "2026-10-03", fresh: false },
   { mandi: "bareilly", crop: "mirch", min: 9000, modal: 9505, max: 10500, vs: 0, arrivals: "med", date: "2026-10-17", fresh: false },
   { mandi: "bareilly", crop: "moong", min: 10050, modal: 10350, max: 10500, vs: 0, arrivals: "med", date: "2026-12-17", fresh: false },
-  { mandi: "bareilly", crop: "moongphali", min: 8977, modal: 8977, max: 8977, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "bareilly", crop: "moongphali", min: 8977, modal: 8977, max: 8977, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "bareilly", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "bareilly", crop: "rice", min: 4313, modal: 4313, max: 4313, vs: 0, arrivals: "med", date: "2026-12-12", fresh: false },
   { mandi: "bareilly", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -177,8 +177,8 @@ MB.prices = [
   { mandi: "deesa", crop: "anar", min: 5000, modal: 7500, max: 10000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "deesa", crop: "arandi", min: 7625, modal: 7675, max: 7700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "deesa", crop: "bajra", min: 2555, modal: 2825, max: 2900, vs: 0, arrivals: "low", date: "2026-12-25", fresh: false },
-  { mandi: "deesa", crop: "gehun", min: 2600, modal: 2800, max: 2850, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "deesa", crop: "gwar", min: 7375, modal: 7650, max: 7755, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
+  { mandi: "deesa", crop: "gehun", min: 2885, modal: 3000, max: 3080, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "deesa", crop: "gwar", min: 6950, modal: 7425, max: 7505, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "deesa", crop: "hara-dhaniya", min: 2000, modal: 2750, max: 3500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "deesa", crop: "hari-mirch", min: 2000, modal: 3500, max: 5000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "deesa", crop: "jau", min: null, modal: 2764, max: null, vs: -42, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -187,10 +187,10 @@ MB.prices = [
   { mandi: "deesa", crop: "lahsun", min: 8000, modal: 12500, max: 17000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "deesa", crop: "moongphali", min: 6055, modal: 7750, max: 9105, vs: 0, arrivals: "low", date: "2026-12-25", fresh: false },
   { mandi: "deesa", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "deesa", crop: "sarson", min: 7625, modal: 7825, max: 7875, vs: 0, arrivals: "med", date: "2026-12-21", fresh: false },
+  { mandi: "deesa", crop: "sarson", min: 8000, modal: 8050, max: 8055, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "deesa", crop: "saunf", min: 8005, modal: 8005, max: 8005, vs: 0, arrivals: "med", date: "2026-09-29", fresh: false },
   { mandi: "deesa", crop: "seb", min: 4000, modal: 6000, max: 8000, vs: 0, arrivals: "med", date: "2026-10-13", fresh: false },
-  { mandi: "deesa", crop: "sua", min: 9760, modal: 9760, max: 9760, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "deesa", crop: "sua", min: 9760, modal: 9760, max: 9760, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "deesa", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "deesa", crop: "til", min: 14105, modal: 14750, max: 15000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "fatehabad", crop: "aalu", min: 1000, modal: 1000, max: 1000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
@@ -209,20 +209,20 @@ MB.prices = [
   { mandi: "fatehabad", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "fatehabad", crop: "seb", min: 10000, modal: 10000, max: 10000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "fatehabad", crop: "tamatar", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "ganaur", crop: "aalu", min: 1000, modal: 1200, max: 1500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "ganaur", crop: "adrak", min: 7000, modal: 7500, max: 8000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "ganaur", crop: "aalu", min: 1000, modal: 1200, max: 1500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "ganaur", crop: "adrak", min: 7000, modal: 7500, max: 8000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "ganaur", crop: "amrood", min: 2500, modal: 2800, max: 3000, vs: 0, arrivals: "med", date: "2026-09-11", fresh: false },
   { mandi: "ganaur", crop: "anar", min: 10000, modal: 10000, max: 12000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
   { mandi: "ganaur", crop: "dhan", min: null, modal: 2489, max: null, vs: 10, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "ganaur", crop: "hara-dhaniya", min: 1500, modal: 1800, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "ganaur", crop: "hara-matar", min: 3000, modal: 3500, max: 4000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "ganaur", crop: "hari-methi", min: 1500, modal: 1800, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "ganaur", crop: "hari-mirch", min: 3000, modal: 4000, max: 5000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "ganaur", crop: "kela", min: 3000, modal: 3500, max: 4000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "ganaur", crop: "hara-dhaniya", min: 1500, modal: 1800, max: 2000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "ganaur", crop: "hara-matar", min: 3000, modal: 3500, max: 4000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "ganaur", crop: "hari-methi", min: 1500, modal: 1800, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "ganaur", crop: "hari-mirch", min: 3000, modal: 3500, max: 4000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "ganaur", crop: "kela", min: 3000, modal: 3500, max: 4000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "ganaur", crop: "lahsun", min: 12000, modal: 14000, max: 15000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "ganaur", crop: "pyaz", min: 2500, modal: 2800, max: 3000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "ganaur", crop: "pyaz", min: 2500, modal: 2800, max: 3000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ganaur", crop: "seb", min: 12000, modal: 14000, max: 15000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "ganaur", crop: "tamatar", min: 2000, modal: 2500, max: 3000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "ganaur", crop: "tamatar", min: 2000, modal: 2500, max: 3000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "goluwala", crop: "aalu", min: 800, modal: 900, max: 900, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "goluwala", crop: "arandi", min: 6300, modal: 6300, max: 6300, vs: 0, arrivals: "med", date: "2026-09-16", fresh: false },
   { mandi: "goluwala", crop: "bajra", min: 2601, modal: 2601, max: 2601, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
@@ -234,23 +234,23 @@ MB.prices = [
   { mandi: "goluwala", crop: "moong", min: 7350, modal: 7870, max: 8111, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
   { mandi: "goluwala", crop: "pyaz", min: 2100, modal: 2700, max: 2700, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
   { mandi: "goluwala", crop: "sarson", min: 7620, modal: 8035, max: 8312, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
-  { mandi: "goluwala", crop: "tamatar", min: 1400, modal: 1700, max: 1700, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
+  { mandi: "goluwala", crop: "tamatar", min: 1500, modal: 1800, max: 1800, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "gondal", crop: "aalu", min: 600, modal: 925, max: 1250, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "gondal", crop: "amrood", min: 1500, modal: 3750, max: 6000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "gondal", crop: "anar", min: 3000, modal: 7750, max: 12500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "gondal", crop: "amrood", min: 1500, modal: 3750, max: 6000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "gondal", crop: "anar", min: 3000, modal: 7750, max: 12500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "gondal", crop: "arandi", min: 5880, modal: 7580, max: 7655, vs: 0, arrivals: "med", date: "2026-10-07", fresh: false },
   { mandi: "gondal", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "chana", min: null, modal: 6766, max: null, vs: -1104, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "dhaniya", min: 13505, modal: 14755, max: 15105, vs: 0, arrivals: "med", date: "2026-10-07", fresh: false },
   { mandi: "gondal", crop: "gehun", min: null, modal: 2674, max: null, vs: 144, arrivals: "low", date: "2026-10-21", fresh: false },
-  { mandi: "gondal", crop: "gwar", min: 1500, modal: 4750, max: 8000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "gondal", crop: "hari-mirch", min: 1000, modal: 2500, max: 4000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "gondal", crop: "gwar", min: 1500, modal: 4750, max: 8000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "gondal", crop: "hari-mirch", min: 1000, modal: 3000, max: 5000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "gondal", crop: "isabgol", min: 11405, modal: 11405, max: 11405, vs: 0, arrivals: "med", date: "2026-09-18", fresh: false },
   { mandi: "gondal", crop: "jeera", min: 12500, modal: 21805, max: 23255, vs: 0, arrivals: "med", date: "2026-10-07", fresh: false },
   { mandi: "gondal", crop: "jowar", min: null, modal: 4935, max: null, vs: 1179, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "gondal", crop: "kela", min: 1500, modal: 2000, max: 2500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "gondal", crop: "kela", min: 1500, modal: 2000, max: 2500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "gondal", crop: "makka", min: null, modal: 2313, max: null, vs: -171, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "methi", min: 2380, modal: 6755, max: 7005, vs: 0, arrivals: "med", date: "2026-09-26", fresh: false },
   { mandi: "gondal", crop: "mirch", min: 14500, modal: 15800, max: 17200, vs: 300, arrivals: "med", date: "2026-08-22", fresh: false },
@@ -258,9 +258,9 @@ MB.prices = [
   { mandi: "gondal", crop: "moongphali", min: null, modal: 7904, max: null, vs: -24, arrivals: "high", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "high", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "gondal", crop: "seb", min: 3500, modal: 10650, max: 17800, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "gondal", crop: "seb", min: 3500, modal: 10650, max: 17800, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "gondal", crop: "soyabean", min: null, modal: 6846, max: null, vs: 132, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "gondal", crop: "tamatar", min: 400, modal: 1200, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "gondal", crop: "tamatar", min: 400, modal: 1200, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "gondal", crop: "til", min: null, modal: 14781, max: null, vs: 756, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gondal", crop: "urad", min: null, modal: 7839, max: null, vs: -244, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "gorakhpur", crop: "aalu", min: null, modal: 1041, max: null, vs: -43, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -328,7 +328,7 @@ MB.prices = [
   { mandi: "harda", crop: "soyabean", min: 6800, modal: 6800, max: 6800, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "harda", crop: "tamatar", min: 800, modal: 850, max: 1000, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "harda", crop: "urad", min: 2000, modal: 7141, max: 8600, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "hathras", crop: "aalu", min: 500, modal: 500, max: 500, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
+  { mandi: "hathras", crop: "aalu", min: 500, modal: 500, max: 500, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "hathras", crop: "adrak", min: 8000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-11-11", fresh: false },
   { mandi: "hathras", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "hathras", crop: "bajra", min: 2505, modal: 2586, max: 2600, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
@@ -336,7 +336,7 @@ MB.prices = [
   { mandi: "hathras", crop: "gehun", min: null, modal: 2674, max: null, vs: 144, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "hathras", crop: "hari-mirch", min: 2500, modal: 2500, max: 2500, vs: 0, arrivals: "med", date: "2026-11-11", fresh: false },
   { mandi: "hathras", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "hathras", crop: "lahsun", min: 21329, modal: 21329, max: 21329, vs: 0, arrivals: "med", date: "2026-09-28", fresh: false },
+  { mandi: "hathras", crop: "lahsun", min: 8000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "hathras", crop: "makka", min: null, modal: 2313, max: null, vs: -171, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "hathras", crop: "methi", min: 5500, modal: 5500, max: 5500, vs: 0, arrivals: "med", date: "2026-10-03", fresh: false },
   { mandi: "hathras", crop: "mirch", min: 10000, modal: 10000, max: 10000, vs: 0, arrivals: "med", date: "2026-10-05", fresh: false },
@@ -349,7 +349,7 @@ MB.prices = [
   { mandi: "hisar", crop: "amrood", min: 2000, modal: 2500, max: 3000, vs: 0, arrivals: "med", date: "2026-08-27", fresh: false },
   { mandi: "hisar", crop: "anar", min: 12000, modal: 14000, max: 15000, vs: 0, arrivals: "med", date: "2026-08-25", fresh: false },
   { mandi: "hisar", crop: "hara-matar", min: 9000, modal: 9500, max: 10000, vs: 0, arrivals: "med", date: "2026-08-25", fresh: false },
-  { mandi: "hisar", crop: "kapas", min: 9300, modal: 9360, max: 9430, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "hisar", crop: "kapas", min: 9300, modal: 9360, max: 9430, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "hisar", crop: "kela", min: 2000, modal: 2250, max: 2500, vs: 0, arrivals: "med", date: "2026-08-25", fresh: false },
   { mandi: "hisar", crop: "lahsun", min: 18000, modal: 19000, max: 20000, vs: 0, arrivals: "med", date: "2026-08-27", fresh: false },
   { mandi: "hisar", crop: "pyaz", min: 3500, modal: 4000, max: 4200, vs: 0, arrivals: "med", date: "2026-08-27", fresh: false },
@@ -360,41 +360,41 @@ MB.prices = [
   { mandi: "indore", crop: "adrak", min: 7000, modal: 7000, max: 7000, vs: 0, arrivals: "med", date: "2026-09-17", fresh: false },
   { mandi: "indore", crop: "anar", min: 3000, modal: 5000, max: 8000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "indore", crop: "arhar", min: 8150, modal: 9745, max: 9745, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "indore", crop: "chana", min: 6505, modal: 8354, max: 8354, vs: 0, arrivals: "high", date: "2026-12-25", fresh: true },
+  { mandi: "indore", crop: "chana", min: 6505, modal: 8354, max: 8354, vs: 0, arrivals: "high", date: "2026-12-25", fresh: false },
   { mandi: "indore", crop: "dhan", min: null, modal: 2489, max: null, vs: 10, arrivals: "low", date: "2026-10-21", fresh: false },
-  { mandi: "indore", crop: "gehun", min: 1990, modal: 2700, max: 3460, vs: 0, arrivals: "high", date: "2026-12-25", fresh: true },
+  { mandi: "indore", crop: "gehun", min: 1990, modal: 2700, max: 3460, vs: 0, arrivals: "high", date: "2026-12-25", fresh: false },
   { mandi: "indore", crop: "haldi", min: 27238, modal: 27238, max: 27238, vs: 0, arrivals: "med", date: "2026-10-09", fresh: false },
   { mandi: "indore", crop: "hara-dhaniya", min: 300, modal: 500, max: 700, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
-  { mandi: "indore", crop: "hara-matar", min: 3285, modal: 3285, max: 3285, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "indore", crop: "hara-matar", min: 3285, modal: 3285, max: 3285, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "indore", crop: "hari-methi", min: 800, modal: 1800, max: 3000, vs: 0, arrivals: "med", date: "2026-08-27", fresh: false },
   { mandi: "indore", crop: "hari-mirch", min: 1000, modal: 1600, max: 2500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "indore", crop: "jeera", min: 22800, modal: 22800, max: 22800, vs: 0, arrivals: "med", date: "2026-10-02", fresh: false },
   { mandi: "indore", crop: "jowar", min: 2879, modal: 2879, max: 2879, vs: 0, arrivals: "med", date: "2026-11-19", fresh: false },
   { mandi: "indore", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "low", date: "2026-10-21", fresh: false },
   { mandi: "indore", crop: "kela", min: 600, modal: 800, max: 1000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
-  { mandi: "indore", crop: "lahsun", min: 4300, modal: 6000, max: 12500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "indore", crop: "makka", min: 2612, modal: 2720, max: 2720, vs: 0, arrivals: "high", date: "2026-12-25", fresh: false },
+  { mandi: "indore", crop: "lahsun", min: 1900, modal: 3500, max: 13800, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "indore", crop: "makka", min: 2726, modal: 2726, max: 2726, vs: 0, arrivals: "high", date: "2026-12-26", fresh: true },
   { mandi: "indore", crop: "masoor", min: 3050, modal: 4492, max: 4492, vs: 0, arrivals: "low", date: "2026-12-16", fresh: false },
   { mandi: "indore", crop: "methi", min: 5705, modal: 5705, max: 5705, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "indore", crop: "mirch", min: 15500, modal: 16300, max: 22100, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "indore", crop: "mirch", min: 15500, modal: 16300, max: 22100, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "indore", crop: "moong", min: 7670, modal: 7700, max: 7700, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "indore", crop: "moongphali", min: 8000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-12-17", fresh: false },
-  { mandi: "indore", crop: "pyaz", min: 1652, modal: 1652, max: 1652, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "indore", crop: "pyaz", min: 409, modal: 1600, max: 1943, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "indore", crop: "sarson", min: 6995, modal: 7505, max: 7505, vs: 0, arrivals: "low", date: "2026-12-22", fresh: false },
   { mandi: "indore", crop: "saunf", min: 12500, modal: 12848, max: 12848, vs: 0, arrivals: "med", date: "2026-09-29", fresh: false },
   { mandi: "indore", crop: "seb", min: 4000, modal: 8000, max: 12000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
-  { mandi: "indore", crop: "soyabean", min: 7200, modal: 7200, max: 7200, vs: 0, arrivals: "high", date: "2026-12-25", fresh: true },
+  { mandi: "indore", crop: "soyabean", min: 7200, modal: 7200, max: 7200, vs: 0, arrivals: "high", date: "2026-12-25", fresh: false },
   { mandi: "indore", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "high", date: "2026-10-21", fresh: false },
   { mandi: "indore", crop: "til", min: 9890, modal: 9890, max: 9890, vs: 0, arrivals: "med", date: "2026-11-18", fresh: false },
-  { mandi: "indore", crop: "urad", min: 7490, modal: 10150, max: 10150, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "jaipur", crop: "aalu", min: 1200, modal: 1400, max: 1600, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "indore", crop: "urad", min: 7490, modal: 10150, max: 10150, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "jaipur", crop: "aalu", min: 1200, modal: 1400, max: 1600, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "jaipur", crop: "adrak", min: 5500, modal: 8600, max: 14500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "jaipur", crop: "amrood", min: 3000, modal: 6000, max: 9000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "jaipur", crop: "anar", min: 3500, modal: 8500, max: 12000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
-  { mandi: "jaipur", crop: "bajra", min: 2480, modal: 2545, max: 2611, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "jaipur", crop: "bajra", min: 2428, modal: 2514, max: 2600, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "jaipur", crop: "chana", min: 6900, modal: 7012, max: 7124, vs: 0, arrivals: "low", date: "2026-12-24", fresh: false },
-  { mandi: "jaipur", crop: "gehun", min: 2750, modal: 2750, max: 2750, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "jaipur", crop: "gwar", min: 7400, modal: 7423, max: 7446, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "jaipur", crop: "gehun", min: 2750, modal: 2750, max: 2750, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "jaipur", crop: "gwar", min: 6200, modal: 6822, max: 7445, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "jaipur", crop: "hara-dhaniya", min: 2000, modal: 6700, max: 11000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "jaipur", crop: "hara-matar", min: 7000, modal: 7200, max: 7500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "jaipur", crop: "hari-mirch", min: 2000, modal: 3375, max: 4000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
@@ -405,21 +405,21 @@ MB.prices = [
   { mandi: "jaipur", crop: "moong", min: null, modal: 8070, max: null, vs: 223, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "jaipur", crop: "moongphali", min: 5500, modal: 6000, max: 6500, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "jaipur", crop: "moth", min: 4180, modal: 4400, max: 4550, vs: 15, arrivals: "low", date: "2026-08-22", fresh: false },
-  { mandi: "jaipur", crop: "pyaz", min: 3000, modal: 3200, max: 3400, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "jaipur", crop: "pyaz", min: 3000, modal: 3200, max: 3400, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "jaipur", crop: "sarson", min: 7100, modal: 7863, max: 8626, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "jaipur", crop: "seb", min: 7000, modal: 11000, max: 20000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "jaipur", crop: "tamatar", min: 800, modal: 1000, max: 1200, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "jaipur", crop: "til", min: 14500, modal: 15000, max: 15501, vs: 0, arrivals: "med", date: "2026-11-20", fresh: false },
   { mandi: "jaipur", crop: "urad", min: null, modal: 7839, max: null, vs: -244, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "jalore", crop: "aalu", min: 800, modal: 900, max: 1000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "jalore", crop: "adrak", min: 5000, modal: 5300, max: 5500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "jalore", crop: "adrak", min: 5000, modal: 5300, max: 5500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "jalore", crop: "gwarphali", min: 3500, modal: 3800, max: 4000, vs: 0, arrivals: "med", date: "2026-10-09", fresh: false },
-  { mandi: "jalore", crop: "hara-dhaniya", min: 2000, modal: 2300, max: 2500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "jalore", crop: "hari-mirch", min: 2800, modal: 3000, max: 3200, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "jalore", crop: "hara-dhaniya", min: 2000, modal: 2300, max: 2500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "jalore", crop: "hari-mirch", min: 2800, modal: 3000, max: 3200, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "jalore", crop: "kela", min: 2500, modal: 2800, max: 3000, vs: 0, arrivals: "med", date: "2026-12-18", fresh: false },
   { mandi: "jalore", crop: "lahsun", min: 13000, modal: 13500, max: 14000, vs: 0, arrivals: "med", date: "2026-08-25", fresh: false },
   { mandi: "jalore", crop: "pyaz", min: 2000, modal: 2300, max: 2500, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
-  { mandi: "jalore", crop: "tamatar", min: 1000, modal: 1100, max: 1200, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "jalore", crop: "tamatar", min: 1000, modal: 1200, max: 1400, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "jind", crop: "aalu", min: null, modal: 1041, max: null, vs: -43, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "jind", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "jind", crop: "seb", min: 1900, modal: 7100, max: 11000, vs: 0, arrivals: "med", date: "2026-10-02", fresh: false },
@@ -470,11 +470,11 @@ MB.prices = [
   { mandi: "kanpur", crop: "moong", min: null, modal: 8070, max: null, vs: 223, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "kanpur", crop: "moongphali", min: 7896, modal: 7896, max: 7896, vs: 0, arrivals: "med", date: "2026-11-04", fresh: false },
   { mandi: "kanpur", crop: "pyaz", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
-  { mandi: "kanpur", crop: "rice", min: 4208, modal: 4402, max: 4550, vs: 0, arrivals: "med", date: "2026-10-17", fresh: false },
+  { mandi: "kanpur", crop: "rice", min: 6000, modal: 6000, max: 6000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "kanpur", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "kanpur", crop: "saunf", min: 8000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-11-04", fresh: false },
   { mandi: "kanpur", crop: "soyabean", min: null, modal: 6846, max: null, vs: 132, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "kanpur", crop: "tamatar", min: 2100, modal: 2100, max: 2100, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
+  { mandi: "kanpur", crop: "tamatar", min: 2100, modal: 2100, max: 2100, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "kanpur", crop: "til", min: 8000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-11-19", fresh: false },
   { mandi: "kekri", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "kekri", crop: "chana", min: 6800, modal: 7020, max: 7125, vs: 0, arrivals: "med", date: "2026-12-12", fresh: false },
@@ -514,7 +514,7 @@ MB.prices = [
   { mandi: "kota", crop: "til", min: 13500, modal: 13500, max: 13500, vs: 0, arrivals: "low", date: "2026-12-22", fresh: false },
   { mandi: "kota", crop: "urad", min: 7800, modal: 7800, max: 7800, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "lucknow", crop: "aalu", min: 700, modal: 700, max: 700, vs: 0, arrivals: "med", date: "2026-11-06", fresh: false },
-  { mandi: "lucknow", crop: "adrak", min: 4000, modal: 4000, max: 4000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "lucknow", crop: "adrak", min: 4000, modal: 4000, max: 4000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "lucknow", crop: "alsi", min: 11500, modal: 11500, max: 11500, vs: 0, arrivals: "med", date: "2026-09-18", fresh: false },
   { mandi: "lucknow", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "lucknow", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -539,13 +539,13 @@ MB.prices = [
   { mandi: "lucknow", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "lucknow", crop: "saunf", min: 20000, modal: 26000, max: 38000, vs: 0, arrivals: "med", date: "2026-10-07", fresh: false },
   { mandi: "lucknow", crop: "soyabean", min: null, modal: 6846, max: null, vs: 132, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "lucknow", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "med", date: "2026-10-21", fresh: false },
+  { mandi: "lucknow", crop: "tamatar", min: 1200, modal: 1200, max: 1200, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "lucknow", crop: "til", min: null, modal: 14781, max: null, vs: 756, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "lunkaransar", crop: "gehun", min: null, modal: 2674, max: null, vs: 144, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "lunkaransar", crop: "gwar", min: 7500, modal: 7616, max: 7731, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "lunkaransar", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "lunkaransar", crop: "moong", min: 7630, modal: 7765, max: 7900, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "lunkaransar", crop: "moongphali", min: 5850, modal: 7678, max: 9505, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "lunkaransar", crop: "moongphali", min: 5850, modal: 7678, max: 9505, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "lunkaransar", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "mainpuri", crop: "aalu", min: 650, modal: 650, max: 650, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "mainpuri", crop: "bajra", min: 1810, modal: 1960, max: 2450, vs: 0, arrivals: "med", date: "2026-11-11", fresh: false },
@@ -590,8 +590,8 @@ MB.prices = [
   { mandi: "mathania", crop: "moong", min: 8000, modal: 8250, max: 8500, vs: 0, arrivals: "med", date: "2026-11-18", fresh: false },
   { mandi: "mathania", crop: "sarson", min: 8000, modal: 8300, max: 8600, vs: 0, arrivals: "med", date: "2026-12-21", fresh: false },
   { mandi: "mathania", crop: "saunf", min: 8500, modal: 10000, max: 11500, vs: 0, arrivals: "med", date: "2026-10-17", fresh: false },
-  { mandi: "mathura", crop: "aalu", min: 700, modal: 700, max: 700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "mathura", crop: "adrak", min: 7000, modal: 7000, max: 7000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "mathura", crop: "aalu", min: 700, modal: 714, max: 800, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "mathura", crop: "adrak", min: 7000, modal: 7000, max: 7000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "mathura", crop: "alsi", min: 25982, modal: 25982, max: 25982, vs: 0, arrivals: "med", date: "2026-09-28", fresh: false },
   { mandi: "mathura", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "mathura", crop: "bajra", min: 2400, modal: 2400, max: 2400, vs: 0, arrivals: "med", date: "2026-11-20", fresh: false },
@@ -600,7 +600,7 @@ MB.prices = [
   { mandi: "mathura", crop: "haldi", min: 8000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-09-30", fresh: false },
   { mandi: "mathura", crop: "hara-dhaniya", min: 11000, modal: 11422, max: 20000, vs: 0, arrivals: "med", date: "2026-09-30", fresh: false },
   { mandi: "mathura", crop: "hara-matar", min: 2800, modal: 2800, max: 2800, vs: 0, arrivals: "med", date: "2026-09-20", fresh: false },
-  { mandi: "mathura", crop: "hari-mirch", min: 2100, modal: 2100, max: 2100, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "mathura", crop: "hari-mirch", min: 4000, modal: 4000, max: 4000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "mathura", crop: "jau", min: null, modal: 2764, max: null, vs: -42, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "mathura", crop: "jowar", min: null, modal: 4935, max: null, vs: 1179, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "mathura", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -636,9 +636,9 @@ MB.prices = [
   { mandi: "meerut", crop: "tamatar", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-11-06", fresh: false },
   { mandi: "mehsana", crop: "aalu", min: null, modal: 1041, max: null, vs: -43, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "mehsana", crop: "amrood", min: 2500, modal: 4500, max: 6500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
-  { mandi: "mehsana", crop: "arandi", min: 7725, modal: 7740, max: 7750, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "mehsana", crop: "arandi", min: 7605, modal: 7650, max: 7710, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "mehsana", crop: "bajra", min: 2300, modal: 2475, max: 2500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "mehsana", crop: "gehun", min: 2750, modal: 3000, max: 3075, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "mehsana", crop: "gehun", min: 2750, modal: 3000, max: 3075, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "mehsana", crop: "hari-mirch", min: 1250, modal: 3000, max: 5000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "mehsana", crop: "kela", min: 1750, modal: 2200, max: 2500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "mehsana", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -733,58 +733,58 @@ MB.prices = [
   { mandi: "panipat", crop: "tamatar", min: 800, modal: 1200, max: 1500, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "patan", crop: "adrak", min: 1500, modal: 2000, max: 2500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "patan", crop: "arandi", min: 7550, modal: 7715, max: 7820, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "patan", crop: "bajra", min: 2550, modal: 2800, max: 2925, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "patan", crop: "bajra", min: 2550, modal: 2800, max: 2925, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "patan", crop: "gehun", min: 2775, modal: 2950, max: 3110, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "patan", crop: "hara-dhaniya", min: 7, modal: 8, max: 9, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "patan", crop: "hari-mirch", min: 2000, modal: 2750, max: 3500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "patan", crop: "isabgol", min: 10000, modal: 10000, max: 10000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
-  { mandi: "patan", crop: "jeera", min: 20000, modal: 23250, max: 23500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "patan", crop: "jeera", min: 18500, modal: 23200, max: 23550, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "patan", crop: "jowar", min: 6005, modal: 6005, max: 6005, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "patan", crop: "kapas", min: 9000, modal: 9550, max: 9960, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "patan", crop: "kapas", min: 9000, modal: 9550, max: 9960, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "patan", crop: "methi", min: 3750, modal: 3750, max: 3750, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "patan", crop: "moong", min: 5555, modal: 5555, max: 5555, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "patan", crop: "moong", min: 5555, modal: 5555, max: 5555, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "patan", crop: "moongphali", min: 6675, modal: 7000, max: 7000, vs: 0, arrivals: "med", date: "2026-12-18", fresh: false },
-  { mandi: "patan", crop: "sarson", min: 7740, modal: 7950, max: 8215, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "patan", crop: "saunf", min: 9500, modal: 12250, max: 12250, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "patan", crop: "sua", min: 8755, modal: 8755, max: 8755, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "patan", crop: "sarson", min: 7900, modal: 8070, max: 8180, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "patan", crop: "saunf", min: 10425, modal: 12350, max: 12350, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "patan", crop: "sua", min: 8755, modal: 8755, max: 8755, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "patan", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "patan", crop: "til", min: 13560, modal: 13560, max: 13560, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "patan", crop: "urad", min: 7350, modal: 8200, max: 8945, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "patan", crop: "til", min: 13500, modal: 13500, max: 13500, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "patan", crop: "urad", min: 7750, modal: 8375, max: 8880, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "rajkot", crop: "aalu", min: 310, modal: 830, max: 1355, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "rajkot", crop: "adrak", min: 5020, modal: 5565, max: 6115, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "rajkot", crop: "arandi", min: 5800, modal: 7000, max: 7640, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "rajkot", crop: "arhar", min: 6170, modal: 8500, max: 10350, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "bajra", min: 2000, modal: 2380, max: 2660, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "chana", min: 6000, modal: 7225, max: 7375, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "dhaniya", min: 10750, modal: 11700, max: 12650, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "gehun", min: 2735, modal: 3035, max: 3320, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "hara-dhaniya", min: 1365, modal: 1695, max: 2030, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "hari-mirch", min: 835, modal: 1450, max: 2070, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "jeera", min: 21875, modal: 23550, max: 24290, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "jowar", min: 2250, modal: 2875, max: 3000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "kapas", min: 9025, modal: 9575, max: 10000, vs: 0, arrivals: "high", date: "2026-12-25", fresh: false },
-  { mandi: "rajkot", crop: "lahsun", min: 4000, modal: 7000, max: 13000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "rajkot", crop: "adrak", min: 4805, modal: 5435, max: 6065, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "arandi", min: 5100, modal: 7350, max: 7530, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "arhar", min: 6170, modal: 8500, max: 10350, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "rajkot", crop: "bajra", min: 2250, modal: 2260, max: 2275, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "chana", min: 6000, modal: 7275, max: 7350, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "dhaniya", min: 8875, modal: 10500, max: 11250, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "gehun", min: 2775, modal: 3025, max: 3245, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "hara-dhaniya", min: 1365, modal: 1695, max: 2030, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "rajkot", crop: "hari-mirch", min: 1525, modal: 2035, max: 2550, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "jeera", min: 21875, modal: 23555, max: 24265, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "jowar", min: 2250, modal: 2875, max: 3000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "rajkot", crop: "kapas", min: 9200, modal: 9625, max: 10105, vs: 0, arrivals: "high", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "lahsun", min: 5225, modal: 7500, max: 10250, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "rajkot", crop: "makka", min: null, modal: 2313, max: null, vs: -171, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "rajkot", crop: "methi", min: 5000, modal: 7250, max: 8375, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "mirch", min: 16000, modal: 22750, max: 25000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "moong", min: 6805, modal: 8500, max: 9250, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "rajkot", crop: "moongphali", min: 6050, modal: 7675, max: 7790, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "rajkot", crop: "methi", min: 5000, modal: 7250, max: 8375, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "rajkot", crop: "mirch", min: 16250, modal: 22500, max: 27500, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "moong", min: 6625, modal: 8525, max: 9225, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "rajkot", crop: "moongphali", min: 6075, modal: 7600, max: 7845, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "rajkot", crop: "pyaz", min: 550, modal: 1400, max: 1525, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "rajkot", crop: "sarson", min: 5100, modal: 7850, max: 8000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "rajkot", crop: "soyabean", min: 6750, modal: 7210, max: 7320, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "rajkot", crop: "soyabean", min: 6900, modal: 7250, max: 7370, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "rajkot", crop: "tamatar", min: 1035, modal: 1545, max: 2060, vs: 0, arrivals: "low", date: "2026-12-25", fresh: false },
-  { mandi: "rajkot", crop: "til", min: 11675, modal: 13450, max: 14875, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "rajkot", crop: "til", min: 12200, modal: 14200, max: 15500, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "rajkot", crop: "urad", min: 8000, modal: 8750, max: 9300, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "ramganj", crop: "aalu", min: null, modal: 1041, max: null, vs: -43, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "adrak", min: 4500, modal: 7400, max: 12000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
-  { mandi: "ramganj", crop: "alsi", min: 8800, modal: 9100, max: 9100, vs: 0, arrivals: "med", date: "2026-12-18", fresh: false },
+  { mandi: "ramganj", crop: "alsi", min: 8700, modal: 8700, max: 8700, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ramganj", crop: "amrood", min: 2000, modal: 2500, max: 2700, vs: 0, arrivals: "med", date: "2026-09-03", fresh: false },
   { mandi: "ramganj", crop: "anar", min: 3000, modal: 7500, max: 11000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "ramganj", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "ramganj", crop: "chana", min: 6350, modal: 6701, max: 6885, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
+  { mandi: "ramganj", crop: "chana", min: 6101, modal: 6650, max: 6851, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ramganj", crop: "dhan", min: null, modal: 2489, max: null, vs: 10, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "dhaniya", min: 8101, modal: 12351, max: 13501, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "ramganj", crop: "gehun", min: 2550, modal: 2785, max: 2925, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
+  { mandi: "ramganj", crop: "gehun", min: 2674, modal: 2830, max: 3000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ramganj", crop: "hara-dhaniya", min: 8000, modal: 9150, max: 12000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "ramganj", crop: "hara-matar", min: 3400, modal: 6700, max: 10000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "ramganj", crop: "hari-mirch", min: 2500, modal: 3500, max: 4000, vs: 0, arrivals: "med", date: "2026-09-03", fresh: false },
@@ -798,9 +798,9 @@ MB.prices = [
   { mandi: "ramganj", crop: "moong", min: null, modal: 8070, max: null, vs: 223, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "rice", min: 1950, modal: 1950, max: 1950, vs: 0, arrivals: "med", date: "2026-08-27", fresh: false },
-  { mandi: "ramganj", crop: "sarson", min: 7201, modal: 7902, max: 8451, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
+  { mandi: "ramganj", crop: "sarson", min: 6200, modal: 7700, max: 8151, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ramganj", crop: "seb", min: 5000, modal: 8000, max: 9000, vs: 0, arrivals: "med", date: "2026-09-03", fresh: false },
-  { mandi: "ramganj", crop: "soyabean", min: 6891, modal: 7281, max: 7375, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
+  { mandi: "ramganj", crop: "soyabean", min: 6200, modal: 7351, max: 7601, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ramganj", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "til", min: 11900, modal: 11900, max: 11900, vs: 0, arrivals: "med", date: "2026-12-21", fresh: false },
   { mandi: "ramganj", crop: "urad", min: 5850, modal: 7151, max: 7773, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
@@ -809,7 +809,7 @@ MB.prices = [
   { mandi: "ratlam", crop: "gehun", min: 2574, modal: 3415, max: 3415, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "ratlam", crop: "hara-matar", min: 2500, modal: 3276, max: 3531, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "ratlam", crop: "lahsun", min: 1986, modal: 9100, max: 17000, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "ratlam", crop: "makka", min: 2700, modal: 2700, max: 2700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "ratlam", crop: "makka", min: 2700, modal: 2700, max: 2700, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "ratlam", crop: "methi", min: 6115, modal: 6115, max: 6115, vs: 0, arrivals: "med", date: "2026-09-22", fresh: false },
   { mandi: "ratlam", crop: "moong", min: null, modal: 8070, max: null, vs: 223, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ratlam", crop: "pyaz", min: 100, modal: 1100, max: 1753, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
@@ -824,12 +824,12 @@ MB.prices = [
   { mandi: "rohtak", crop: "kela", min: 1800, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "rohtak", crop: "pyaz", min: 2000, modal: 2500, max: 3500, vs: 0, arrivals: "med", date: "2026-12-21", fresh: false },
   { mandi: "rohtak", crop: "seb", min: 8000, modal: 9000, max: 11000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
-  { mandi: "rohtak", crop: "tamatar", min: 1000, modal: 1500, max: 2500, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
+  { mandi: "rohtak", crop: "tamatar", min: 1000, modal: 1500, max: 2000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "saharanpur", crop: "aalu", min: 800, modal: 800, max: 800, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "saharanpur", crop: "adrak", min: 3500, modal: 3524, max: 3800, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "saharanpur", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "saharanpur", crop: "chana", min: null, modal: 6766, max: null, vs: -1104, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "saharanpur", crop: "dhan", min: 3454, modal: 3454, max: 3454, vs: 0, arrivals: "med", date: "2026-11-04", fresh: false },
+  { mandi: "saharanpur", crop: "dhan", min: 3400, modal: 3400, max: 3400, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "saharanpur", crop: "gehun", min: null, modal: 2674, max: null, vs: 144, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "saharanpur", crop: "haldi", min: 11170, modal: 12266, max: 13180, vs: 0, arrivals: "med", date: "2026-10-07", fresh: false },
   { mandi: "saharanpur", crop: "hara-dhaniya", min: 7162, modal: 7895, max: 8500, vs: 0, arrivals: "med", date: "2026-09-30", fresh: false },
@@ -848,49 +848,49 @@ MB.prices = [
   { mandi: "saharanpur", crop: "rice", min: 8891, modal: 8891, max: 8891, vs: 0, arrivals: "med", date: "2026-10-17", fresh: false },
   { mandi: "saharanpur", crop: "saunf", min: 7200, modal: 7200, max: 7200, vs: 0, arrivals: "med", date: "2026-09-30", fresh: false },
   { mandi: "saharanpur", crop: "tamatar", min: 900, modal: 1031, max: 1300, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "shahabad", crop: "aalu", min: 800, modal: 800, max: 900, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
+  { mandi: "shahabad", crop: "aalu", min: 400, modal: 850, max: 900, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "shahabad", crop: "adrak", min: 6000, modal: 6500, max: 7000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "shahabad", crop: "amrood", min: 2895, modal: 4000, max: 5000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
+  { mandi: "shahabad", crop: "amrood", min: 2500, modal: 4000, max: 5000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "shahabad", crop: "anar", min: 4400, modal: 6000, max: 10450, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "shahabad", crop: "dhan", min: null, modal: 2489, max: null, vs: 10, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "shahabad", crop: "gehun", min: null, modal: 2674, max: null, vs: 144, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "shahabad", crop: "gwarphali", min: 3500, modal: 3700, max: 4000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
-  { mandi: "shahabad", crop: "hara-matar", min: 2000, modal: 2500, max: 3000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "shahabad", crop: "hari-mirch", min: 2500, modal: 3000, max: 3500, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "shahabad", crop: "kela", min: 2800, modal: 3300, max: 3500, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "shahabad", crop: "lahsun", min: 14000, modal: 16000, max: 18100, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
+  { mandi: "shahabad", crop: "hara-matar", min: 2200, modal: 2500, max: 3000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "shahabad", crop: "hari-mirch", min: 2500, modal: 3000, max: 3500, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "shahabad", crop: "kela", min: 2800, modal: 3500, max: 4100, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "shahabad", crop: "lahsun", min: 8000, modal: 11000, max: 16000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "shahabad", crop: "makka", min: null, modal: 2313, max: null, vs: -171, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "shahabad", crop: "pyaz", min: 1800, modal: 2000, max: 3000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
+  { mandi: "shahabad", crop: "pyaz", min: 1800, modal: 2500, max: 3000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "shahabad", crop: "rice", min: 1950, modal: 1950, max: 1950, vs: 0, arrivals: "med", date: "2026-08-27", fresh: false },
-  { mandi: "shahabad", crop: "seb", min: 6000, modal: 7000, max: 10000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "shahabad", crop: "tamatar", min: 1200, modal: 1300, max: 1800, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
+  { mandi: "shahabad", crop: "seb", min: 5000, modal: 7500, max: 10000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "shahabad", crop: "tamatar", min: 1000, modal: 1500, max: 1800, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "sirsa", crop: "aalu", min: null, modal: 1041, max: null, vs: -43, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sirsa", crop: "adrak", min: 3500, modal: 3500, max: 3500, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
-  { mandi: "sirsa", crop: "amrood", min: 2300, modal: 2500, max: 2500, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
+  { mandi: "sirsa", crop: "amrood", min: 2000, modal: 2500, max: 6000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "sirsa", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sirsa", crop: "chana", min: null, modal: 6766, max: null, vs: -1104, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sirsa", crop: "dhan", min: 4250, modal: 4400, max: 4650, vs: 0, arrivals: "med", date: "2026-12-19", fresh: false },
   { mandi: "sirsa", crop: "gehun", min: null, modal: 2674, max: null, vs: 144, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sirsa", crop: "hari-mirch", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "sirsa", crop: "kapas", min: 9450, modal: 9600, max: 9725, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "sirsa", crop: "kela", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
+  { mandi: "sirsa", crop: "kela", min: 2000, modal: 2000, max: 2000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "sirsa", crop: "pyaz", min: 1900, modal: 2200, max: 2700, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "sirsa", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "sirsa", crop: "seb", min: 10000, modal: 11000, max: 12000, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
-  { mandi: "sirsa", crop: "tamatar", min: 800, modal: 1600, max: 2000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
+  { mandi: "sirsa", crop: "seb", min: 5000, modal: 11000, max: 15000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "sirsa", crop: "tamatar", min: 1300, modal: 1600, max: 2000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "siwani", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "siwani", crop: "gwar", min: 6499, modal: 6499, max: 6499, vs: 0, arrivals: "med", date: "2026-10-05", fresh: false },
   { mandi: "siwani", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "siwani", crop: "moong", min: null, modal: 8070, max: null, vs: 223, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sonepat", crop: "aalu", min: 1000, modal: 1400, max: 1420, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "sonepat", crop: "adrak", min: 6000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "sonepat", crop: "adrak", min: 6000, modal: 8000, max: 8000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "sonepat", crop: "amrood", min: 2500, modal: 4000, max: 4010, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "sonepat", crop: "anar", min: 6000, modal: 7000, max: 8000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "sonepat", crop: "hara-matar", min: 2500, modal: 3000, max: 3510, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "sonepat", crop: "kela", min: 3000, modal: 3400, max: 3495, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "sonepat", crop: "kela", min: 3000, modal: 3400, max: 3495, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "sonepat", crop: "pyaz", min: 2500, modal: 3000, max: 3490, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "sonepat", crop: "seb", min: 8000, modal: 12000, max: 12005, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "sonepat", crop: "tamatar", min: 2500, modal: 3000, max: 3500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "sonepat", crop: "tamatar", min: 2500, modal: 3000, max: 3500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "sri-ganganagar", crop: "arandi", min: 7320, modal: 7320, max: 7320, vs: 0, arrivals: "med", date: "2026-10-05", fresh: false },
   { mandi: "sri-ganganagar", crop: "bajra", min: 2690, modal: 2732, max: 2815, vs: 0, arrivals: "low", date: "2026-11-11", fresh: false },
   { mandi: "sri-ganganagar", crop: "chana", min: null, modal: 6766, max: null, vs: -1104, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -903,17 +903,17 @@ MB.prices = [
   { mandi: "sri-ganganagar", crop: "moong", min: 5705, modal: 8000, max: 8225, vs: 0, arrivals: "low", date: "2026-11-11", fresh: false },
   { mandi: "sri-ganganagar", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sri-ganganagar", crop: "sarson", min: null, modal: 8419, max: null, vs: 38, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "tarori", crop: "aalu", min: 1000, modal: 1100, max: 1200, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "tarori", crop: "kela", min: 2000, modal: 2500, max: 2500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "tarori", crop: "aalu", min: 1000, modal: 1200, max: 1200, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "tarori", crop: "kela", min: 2000, modal: 2200, max: 2500, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "tarori", crop: "pyaz", min: 2000, modal: 3000, max: 3500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "tarori", crop: "seb", min: 6000, modal: 6500, max: 7500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "tarori", crop: "tamatar", min: 1000, modal: 1500, max: 2000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "ujjain", crop: "aalu", min: 120, modal: 1167, max: 1167, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "tarori", crop: "tamatar", min: 1000, modal: 1500, max: 2000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
+  { mandi: "ujjain", crop: "aalu", min: 120, modal: 1167, max: 1167, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "ujjain", crop: "adrak", min: 530, modal: 1356, max: 2330, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "ujjain", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ujjain", crop: "chana", min: 5201, modal: 10100, max: 10100, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "ujjain", crop: "dhan", min: 3200, modal: 3225, max: 3225, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
-  { mandi: "ujjain", crop: "gehun", min: 2500, modal: 2500, max: 2500, vs: 0, arrivals: "low", date: "2026-12-25", fresh: false },
+  { mandi: "ujjain", crop: "gehun", min: 2500, modal: 2505, max: 2505, vs: 0, arrivals: "low", date: "2026-12-26", fresh: true },
   { mandi: "ujjain", crop: "hara-dhaniya", min: 540, modal: 1293, max: 2180, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
   { mandi: "ujjain", crop: "hara-matar", min: 2900, modal: 2900, max: 2900, vs: 0, arrivals: "med", date: "2026-12-21", fresh: false },
   { mandi: "ujjain", crop: "hari-mirch", min: 550, modal: 1364, max: 2280, vs: 0, arrivals: "med", date: "2026-08-31", fresh: false },
@@ -921,22 +921,22 @@ MB.prices = [
   { mandi: "ujjain", crop: "makka", min: 2750, modal: 2750, max: 2750, vs: 0, arrivals: "med", date: "2026-11-18", fresh: false },
   { mandi: "ujjain", crop: "methi", min: 6560, modal: 6560, max: 6560, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "ujjain", crop: "moong", min: 3300, modal: 5500, max: 5500, vs: 0, arrivals: "med", date: "2026-12-21", fresh: false },
-  { mandi: "ujjain", crop: "pyaz", min: 650, modal: 1455, max: 1455, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "ujjain", crop: "pyaz", min: 551, modal: 1490, max: 1490, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ujjain", crop: "sarson", min: 7000, modal: 7000, max: 7000, vs: 0, arrivals: "med", date: "2026-12-24", fresh: false },
   { mandi: "ujjain", crop: "seb", min: 2333, modal: 6034, max: 9000, vs: 0, arrivals: "med", date: "2026-08-27", fresh: false },
-  { mandi: "ujjain", crop: "soyabean", min: 5500, modal: 5500, max: 6500, vs: 0, arrivals: "high", date: "2026-12-25", fresh: true },
+  { mandi: "ujjain", crop: "soyabean", min: 5500, modal: 5500, max: 6500, vs: 0, arrivals: "high", date: "2026-12-25", fresh: false },
   { mandi: "ujjain", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ujjain", crop: "til", min: null, modal: 14781, max: null, vs: 756, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ujjain", crop: "urad", min: 5353, modal: 6490, max: 6490, vs: 0, arrivals: "low", date: "2026-12-23", fresh: false },
   { mandi: "unjha", crop: "dhaniya", min: 12000, modal: 12000, max: 12000, vs: 0, arrivals: "med", date: "2026-09-22", fresh: false },
   { mandi: "unjha", crop: "gwar", min: 5400, modal: 5650, max: 5800, vs: 30, arrivals: "low", date: "2026-08-22", fresh: false },
-  { mandi: "unjha", crop: "isabgol", min: 11600, modal: 16350, max: 18825, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
-  { mandi: "unjha", crop: "jeera", min: 22625, modal: 24625, max: 28605, vs: 0, arrivals: "high", date: "2026-12-23", fresh: false },
+  { mandi: "unjha", crop: "isabgol", min: 11600, modal: 16350, max: 18825, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "unjha", crop: "jeera", min: 20300, modal: 24350, max: 25250, vs: 0, arrivals: "high", date: "2026-12-26", fresh: true },
   { mandi: "unjha", crop: "methi", min: 7000, modal: 7400, max: 8075, vs: 0, arrivals: "med", date: "2026-12-22", fresh: false },
   { mandi: "unjha", crop: "sarson", min: 8250, modal: 8250, max: 8250, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "unjha", crop: "saunf", min: 11055, modal: 14500, max: 18000, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
+  { mandi: "unjha", crop: "saunf", min: 11500, modal: 15500, max: 32000, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "unjha", crop: "sua", min: 10000, modal: 10750, max: 10925, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
-  { mandi: "unjha", crop: "til", min: 13850, modal: 13850, max: 13850, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "unjha", crop: "til", min: 13850, modal: 13850, max: 13850, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "sri-ganganagar", crop: "jowar", min: null, modal: 4935, max: null, vs: 1179, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sri-ganganagar", crop: "dhan", min: null, modal: 2489, max: null, vs: 10, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "sri-ganganagar", crop: "moongphali", min: null, modal: 7904, max: null, vs: -24, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -974,7 +974,7 @@ MB.prices = [
   { mandi: "kota", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "bajra", min: null, modal: 2412, max: null, vs: 48, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "jau", min: null, modal: 2764, max: null, vs: -42, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "ramganj", crop: "jowar", min: 7799, modal: 7811, max: 7960, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
+  { mandi: "ramganj", crop: "jowar", min: 7900, modal: 8000, max: 8001, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "ramganj", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "ramganj", crop: "moongphali", min: null, modal: 7904, max: null, vs: -24, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "kekri", crop: "dhan", min: null, modal: 2489, max: null, vs: 10, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -997,7 +997,7 @@ MB.prices = [
   { mandi: "beawar", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "beawar", crop: "aalu", min: null, modal: 1041, max: null, vs: -43, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "beawar", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "baran", crop: "jowar", min: 3100, modal: 3100, max: 3100, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "baran", crop: "jowar", min: 3100, modal: 3100, max: 3100, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "baran", crop: "kapas", min: null, modal: 9260, max: null, vs: -124, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "baran", crop: "moongphali", min: null, modal: 7904, max: null, vs: -24, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "baran", crop: "masoor", min: null, modal: 7193, max: null, vs: null, arrivals: "med", date: "2026-10-21", fresh: false },
@@ -1510,5963 +1510,21 @@ MB.prices = [
   { mandi: "mainpuri", crop: "arhar", min: null, modal: 9128, max: null, vs: -323, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "mainpuri", crop: "pyaz", min: null, modal: 3731, max: null, vs: 210, arrivals: "med", date: "2026-10-21", fresh: false },
   { mandi: "mainpuri", crop: "tamatar", min: null, modal: 1092, max: null, vs: -261, arrivals: "med", date: "2026-10-21", fresh: false },
-  { mandi: "jalore", crop: "hari-methi", min: 1500, modal: 1600, max: 1800, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "jalore", crop: "hari-methi", min: 1500, modal: 1600, max: 1800, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "beawar", crop: "isabgol", min: 14000, modal: 14000, max: 14000, vs: 0, arrivals: "med", date: "2026-11-03", fresh: false },
   { mandi: "amreli", crop: "mirch", min: 10700, modal: 14000, max: 14250, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
-  { mandi: "jalore", crop: "hara-matar", min: 3000, modal: 3300, max: 3500, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
+  { mandi: "jalore", crop: "hara-matar", min: 3000, modal: 3300, max: 3500, vs: 0, arrivals: "med", date: "2026-12-26", fresh: true },
   { mandi: "jalore", crop: "haldi", min: 3500, modal: 3800, max: 4000, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "rajkot", crop: "gwarphali", min: 3930, modal: 5410, max: 6890, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "hisar", crop: "moongphali", min: 4900, modal: 6000, max: 6370, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "harda", crop: "hari-methi", min: 1000, modal: 1200, max: 1300, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
   { mandi: "gorakhpur", crop: "saunf", min: 8600, modal: 8600, max: 8600, vs: 0, arrivals: "med", date: "2026-11-20", fresh: false },
-  { mandi: "hisar", crop: "moong", min: 8780, modal: 8780, max: 8780, vs: 0, arrivals: "med", date: "2026-12-25", fresh: true },
+  { mandi: "hisar", crop: "moong", min: 8780, modal: 8780, max: 8780, vs: 0, arrivals: "med", date: "2026-12-25", fresh: false },
   { mandi: "baran", crop: "gwar", min: 6500, modal: 6500, max: 6500, vs: 0, arrivals: "med", date: "2026-12-19", fresh: false },
   { mandi: "indore", crop: "alsi", min: 8700, modal: 8700, max: 8700, vs: 0, arrivals: "med", date: "2026-12-23", fresh: false },
 ];
 
 MB.priceHistory = {
-  "2026-12-16": [
-    {
-      "arrivals": "high",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "agra",
-      "max": 500,
-      "min": 500,
-      "modal": 500,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "agra",
-      "max": 500,
-      "min": 500,
-      "modal": 500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "mandi": "agra",
-      "max": 1300,
-      "min": 1300,
-      "modal": 1300,
-      "vs": 0
-    },
-    {
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "agra",
-      "max": 1300,
-      "min": 1300,
-      "modal": 1300,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "agra",
-      "max": 800,
-      "min": 800,
-      "modal": 800,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "agra",
-      "max": 800,
-      "min": 800,
-      "modal": 800,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 7350,
-      "min": 6000,
-      "modal": 7350,
-      "vs": 0
-    },
-    {
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 7350,
-      "min": 6000,
-      "modal": 7350,
-      "variety": "Castor seed"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arhar",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 7675,
-      "min": 5000,
-      "modal": 7200,
-      "vs": 0
-    },
-    {
-      "crop": "arhar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 7675,
-      "min": 5000,
-      "modal": 7200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 7400,
-      "min": 6425,
-      "modal": 7300,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 7400,
-      "min": 6425,
-      "modal": 7300,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 3225,
-      "min": 2750,
-      "modal": 3125,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 3225,
-      "min": 2750,
-      "modal": 3125,
-      "variety": "Rajasthan Tukdi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 24500,
-      "min": 15500,
-      "modal": 24225,
-      "vs": 0
-    },
-    {
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 24500,
-      "min": 15500,
-      "modal": 24225,
-      "variety": "Cummin Seed(Jeera)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 7425,
-      "min": 6475,
-      "modal": 7425,
-      "vs": 0
-    },
-    {
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 7425,
-      "min": 6475,
-      "modal": 7425,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "high",
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 10000,
-      "min": 5900,
-      "modal": 9750,
-      "vs": 0
-    },
-    {
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 10000,
-      "min": 5900,
-      "modal": 9750,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 3375,
-      "min": 2500,
-      "modal": 3250,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 3375,
-      "min": 2500,
-      "modal": 3250,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "methi",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 7400,
-      "min": 6075,
-      "modal": 6850,
-      "vs": 0
-    },
-    {
-      "crop": "methi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 7400,
-      "min": 6075,
-      "modal": 6850,
-      "variety": "Methiseeds"
-    },
-    {
-      "arrivals": "med",
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 24350,
-      "min": 10600,
-      "modal": 20100,
-      "vs": 0
-    },
-    {
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 24350,
-      "min": 10600,
-      "modal": 20100,
-      "variety": "Red"
-    },
-    {
-      "arrivals": "high",
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 7675,
-      "min": 5500,
-      "modal": 7500,
-      "vs": 0
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 9425,
-      "min": 7500,
-      "modal": 9250,
-      "variety": "Groundnut(Split)"
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 7675,
-      "min": 5500,
-      "modal": 7500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 7150,
-      "min": 6000,
-      "modal": 7075,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 7150,
-      "min": 6000,
-      "modal": 7075,
-      "variety": "Soyabeen"
-    },
-    {
-      "arrivals": "med",
-      "crop": "til",
-      "date": "2026-12-16",
-      "mandi": "amreli",
-      "max": 15650,
-      "min": 10000,
-      "modal": 14725,
-      "vs": 0
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "amreli",
-      "max": 15650,
-      "min": 10000,
-      "modal": 14725,
-      "variety": "White"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "anupgarh",
-      "max": 2745,
-      "min": 2745,
-      "modal": 2745,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 2745,
-      "min": 2745,
-      "modal": 2745,
-      "variety": "Deshi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "mandi": "anupgarh",
-      "max": 3400,
-      "min": 3400,
-      "modal": 3400,
-      "vs": 0
-    },
-    {
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 3400,
-      "min": 3400,
-      "modal": 3400,
-      "variety": "Paddy"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "anupgarh",
-      "max": 2700,
-      "min": 2700,
-      "modal": 2700,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 2700,
-      "min": 2700,
-      "modal": 2700,
-      "variety": "Dara"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gwar",
-      "date": "2026-12-16",
-      "mandi": "anupgarh",
-      "max": 7551,
-      "min": 7551,
-      "modal": 7551,
-      "vs": 0
-    },
-    {
-      "crop": "gwar",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 7551,
-      "min": 7551,
-      "modal": 7551,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "mandi": "anupgarh",
-      "max": 8245,
-      "min": 8245,
-      "modal": 8245,
-      "vs": 0
-    },
-    {
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 8245,
-      "min": 8245,
-      "modal": 8245,
-      "variety": "American"
-    },
-    {
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 9591,
-      "min": 9591,
-      "modal": 9591,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moong",
-      "date": "2026-12-16",
-      "mandi": "anupgarh",
-      "max": 8071,
-      "min": 8071,
-      "modal": 8071,
-      "vs": 0
-    },
-    {
-      "crop": "moong",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 8071,
-      "min": 8071,
-      "modal": 8071,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "anupgarh",
-      "max": 8150,
-      "min": 8150,
-      "modal": 8150,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "Grade Range-1",
-      "mandi": "anupgarh",
-      "max": 8150,
-      "min": 8150,
-      "modal": 8150,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 700,
-      "min": 500,
-      "modal": 600,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 700,
-      "min": 500,
-      "modal": 600,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "alsi",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 9800,
-      "min": 9800,
-      "modal": 9800,
-      "vs": 0
-    },
-    {
-      "crop": "alsi",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 9800,
-      "min": 9800,
-      "modal": 9800,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 6950,
-      "min": 6561,
-      "modal": 6881,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 6950,
-      "min": 6561,
-      "modal": 6881,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 13250,
-      "min": 11801,
-      "modal": 12900,
-      "vs": 0
-    },
-    {
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 13250,
-      "min": 11801,
-      "modal": 12900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 3126,
-      "min": 2675,
-      "modal": 2900,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 3126,
-      "min": 2675,
-      "modal": 2900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 17500,
-      "min": 5410,
-      "modal": 10300,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 17500,
-      "min": 5410,
-      "modal": 10300,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 2725,
-      "min": 2500,
-      "modal": 2690,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 2725,
-      "min": 2500,
-      "modal": 2690,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "methi",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 5501,
-      "min": 5501,
-      "modal": 5501,
-      "vs": 0
-    },
-    {
-      "crop": "methi",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 5501,
-      "min": 5501,
-      "modal": 5501,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 1300,
-      "min": 800,
-      "modal": 1000,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 1300,
-      "min": 800,
-      "modal": 1000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 8655,
-      "min": 8076,
-      "modal": 8350,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 8655,
-      "min": 8076,
-      "modal": 8350,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 7300,
-      "min": 6200,
-      "modal": 7220,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 7300,
-      "min": 6200,
-      "modal": 7220,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 700,
-      "min": 300,
-      "modal": 450,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 700,
-      "min": 300,
-      "modal": 450,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "til",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 14400,
-      "min": 12050,
-      "modal": 13510,
-      "vs": 0
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 14400,
-      "min": 12050,
-      "modal": 13510,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "baran",
-      "max": 8012,
-      "min": 6870,
-      "modal": 7325,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "baran",
-      "max": 8012,
-      "min": 6870,
-      "modal": 7325,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 7575,
-      "min": 7500,
-      "modal": 7550,
-      "vs": 0
-    },
-    {
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 7575,
-      "min": 7500,
-      "modal": 7550,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "low",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 3125,
-      "min": 2625,
-      "modal": 2925,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 3125,
-      "min": 2625,
-      "modal": 2925,
-      "variety": "Bold"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 3025,
-      "min": 2805,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 3025,
-      "min": 2805,
-      "modal": 3000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gwar",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 7660,
-      "min": 7255,
-      "modal": 7575,
-      "vs": 0
-    },
-    {
-      "crop": "gwar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 7660,
-      "min": 7255,
-      "modal": 7575,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 24000,
-      "min": 23825,
-      "modal": 23900,
-      "vs": 0
-    },
-    {
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 24000,
-      "min": 23825,
-      "modal": 23900,
-      "variety": "Bold"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 6005,
-      "min": 5250,
-      "modal": 5900,
-      "vs": 0
-    },
-    {
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 6005,
-      "min": 5250,
-      "modal": 5900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "low",
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 8755,
-      "min": 5655,
-      "modal": 7500,
-      "vs": 0
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 8755,
-      "min": 5655,
-      "modal": 7500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "deesa",
-      "max": 8510,
-      "min": 8400,
-      "modal": 8500,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "deesa",
-      "max": 8510,
-      "min": 8400,
-      "modal": 8500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "fatehabad",
-      "max": 1000,
-      "min": 1000,
-      "modal": 1000,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "fatehabad",
-      "max": 1000,
-      "min": 1000,
-      "modal": 1000,
-      "variety": "Potato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "mandi": "fatehabad",
-      "max": 3000,
-      "min": 3000,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "fatehabad",
-      "max": 3000,
-      "min": 3000,
-      "modal": 3000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "anar",
-      "date": "2026-12-16",
-      "mandi": "fatehabad",
-      "max": 10000,
-      "min": 10000,
-      "modal": 10000,
-      "vs": 0
-    },
-    {
-      "crop": "anar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "fatehabad",
-      "max": 10000,
-      "min": 10000,
-      "modal": 10000,
-      "variety": "Pomogranate"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "fatehabad",
-      "max": 10000,
-      "min": 10000,
-      "modal": 10000,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "fatehabad",
-      "max": 10000,
-      "min": 10000,
-      "modal": 10000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "fatehabad",
-      "max": 2000,
-      "min": 2000,
-      "modal": 2000,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "fatehabad",
-      "max": 2000,
-      "min": 2000,
-      "modal": 2000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "fatehabad",
-      "max": 8000,
-      "min": 8000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "fatehabad",
-      "max": 8000,
-      "min": 8000,
-      "modal": 8000,
-      "variety": "Apple"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "fatehabad",
-      "max": 2500,
-      "min": 2500,
-      "modal": 2500,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "fatehabad",
-      "max": 2500,
-      "min": 2500,
-      "modal": 2500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 1500,
-      "min": 1000,
-      "modal": 1200,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ganaur",
-      "max": 1500,
-      "min": 1000,
-      "modal": 1200,
-      "variety": "Potato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "anar",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 15000,
-      "min": 12000,
-      "modal": 14000,
-      "vs": 0
-    },
-    {
-      "crop": "anar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "ganaur",
-      "max": 15000,
-      "min": 12000,
-      "modal": 14000,
-      "variety": "Pomogranate"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 2000,
-      "min": 1500,
-      "modal": 1800,
-      "vs": 0
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "ganaur",
-      "max": 2000,
-      "min": 1500,
-      "modal": 1800,
-      "variety": "Coriander"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 4500,
-      "min": 4000,
-      "modal": 4200,
-      "vs": 0
-    },
-    {
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "ganaur",
-      "max": 4500,
-      "min": 4000,
-      "modal": 4200,
-      "variety": "Peas Wet"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-methi",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 2000,
-      "min": 1500,
-      "modal": 1800,
-      "vs": 0
-    },
-    {
-      "crop": "hari-methi",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "ganaur",
-      "max": 2000,
-      "min": 1500,
-      "modal": 1800,
-      "variety": "Methi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kela",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 4000,
-      "min": 3000,
-      "modal": 3500,
-      "vs": 0
-    },
-    {
-      "crop": "kela",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "ganaur",
-      "max": 4000,
-      "min": 3000,
-      "modal": 3500,
-      "variety": "Banana - Ripe"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 3000,
-      "min": 2500,
-      "modal": 2800,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ganaur",
-      "max": 3000,
-      "min": 2500,
-      "modal": 2800,
-      "variety": "Onion"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 15000,
-      "min": 12000,
-      "modal": 14000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "ganaur",
-      "max": 15000,
-      "min": 12000,
-      "modal": 14000,
-      "variety": "Apple"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "ganaur",
-      "max": 2500,
-      "min": 2000,
-      "modal": 2200,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ganaur",
-      "max": 2500,
-      "min": 2000,
-      "modal": 2200,
-      "variety": "Tomato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "mandi": "gondal",
-      "max": 5500,
-      "min": 1000,
-      "modal": 3250,
-      "vs": 0
-    },
-    {
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "gondal",
-      "max": 5500,
-      "min": 1000,
-      "modal": 3250,
-      "variety": "Guava"
-    },
-    {
-      "arrivals": "med",
-      "crop": "anar",
-      "date": "2026-12-16",
-      "mandi": "gondal",
-      "max": 8500,
-      "min": 1500,
-      "modal": 5000,
-      "vs": 0
-    },
-    {
-      "crop": "anar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "gondal",
-      "max": 8500,
-      "min": 1500,
-      "modal": 5000,
-      "variety": "Pomogranate"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gwar",
-      "date": "2026-12-16",
-      "mandi": "gondal",
-      "max": 6000,
-      "min": 2000,
-      "modal": 4000,
-      "vs": 0
-    },
-    {
-      "crop": "gwar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "gondal",
-      "max": 6000,
-      "min": 2000,
-      "modal": 4000,
-      "variety": "Gwar"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "mandi": "gondal",
-      "max": 5000,
-      "min": 900,
-      "modal": 2950,
-      "vs": 0
-    },
-    {
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "gondal",
-      "max": 5000,
-      "min": 900,
-      "modal": 2950,
-      "variety": "Green Chilly"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "gondal",
-      "max": 2000,
-      "min": 200,
-      "modal": 1100,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "gondal",
-      "max": 2000,
-      "min": 200,
-      "modal": 1100,
-      "variety": "Tomato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "mandi": "guntur",
-      "max": 27500,
-      "min": 17000,
-      "modal": 27000,
-      "vs": 0
-    },
-    {
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "guntur",
-      "max": 28000,
-      "min": 18000,
-      "modal": 27000,
-      "variety": "Guntur"
-    },
-    {
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "guntur",
-      "max": 27500,
-      "min": 17000,
-      "modal": 27000,
-      "variety": "Red"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "hapur",
-      "max": 600,
-      "min": 600,
-      "modal": 600,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "hapur",
-      "max": 600,
-      "min": 600,
-      "modal": 600,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "mandi": "hapur",
-      "max": 4000,
-      "min": 4000,
-      "modal": 4000,
-      "vs": 0
-    },
-    {
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "hapur",
-      "max": 4000,
-      "min": 4000,
-      "modal": 4000,
-      "variety": "Basmati"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 1150,
-      "min": 1000,
-      "modal": 1100,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "harda",
-      "max": 1150,
-      "min": 1000,
-      "modal": 1100,
-      "variety": "Desi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 9110,
-      "min": 2909,
-      "modal": 6500,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 7750,
-      "min": 4000,
-      "modal": 6300,
-      "variety": "Chana Kabuli"
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 7100,
-      "min": 3451,
-      "modal": 6500,
-      "variety": "Desi (F.A.Q. Split)"
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 9110,
-      "min": 2909,
-      "modal": 6500,
-      "variety": "Dollar Gram"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 2956,
-      "min": 2050,
-      "modal": 2780,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 2956,
-      "min": 2050,
-      "modal": 2780,
-      "variety": "Mill Quality"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 1300,
-      "min": 1000,
-      "modal": 1200,
-      "vs": 0
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "harda",
-      "max": 1300,
-      "min": 1000,
-      "modal": 1200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-methi",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 900,
-      "min": 700,
-      "modal": 850,
-      "vs": 0
-    },
-    {
-      "crop": "hari-methi",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "harda",
-      "max": 900,
-      "min": 700,
-      "modal": 850,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 1800,
-      "min": 1500,
-      "modal": 1600,
-      "vs": 0
-    },
-    {
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "harda",
-      "max": 1800,
-      "min": 1500,
-      "modal": 1600,
-      "variety": "Green Chilly"
-    },
-    {
-      "arrivals": "med",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 2686,
-      "min": 1700,
-      "modal": 2590,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 2686,
-      "min": 1700,
-      "modal": 2590,
-      "variety": "Yellow"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moong",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 8152,
-      "min": 2400,
-      "modal": 7926,
-      "vs": 0
-    },
-    {
-      "crop": "moong",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 8152,
-      "min": 2400,
-      "modal": 7926,
-      "variety": "Green (Whole)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 7501,
-      "min": 6400,
-      "modal": 7501,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 7501,
-      "min": 6400,
-      "modal": 7501,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 8500,
-      "min": 7000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "harda",
-      "max": 8500,
-      "min": 7000,
-      "modal": 8000,
-      "variety": "Apple"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 7469,
-      "min": 1000,
-      "modal": 6960,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 7260,
-      "min": 7200,
-      "modal": 7260,
-      "variety": "Soyabeen"
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 7469,
-      "min": 1000,
-      "modal": 6960,
-      "variety": "Yellow"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 1000,
-      "min": 800,
-      "modal": 850,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "harda",
-      "max": 1000,
-      "min": 800,
-      "modal": 850,
-      "variety": "Deshi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "harda",
-      "max": 8700,
-      "min": 1000,
-      "modal": 8200,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "harda",
-      "max": 8700,
-      "min": 1000,
-      "modal": 8200,
-      "variety": "Urda/Urd"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "mandi": "hisar",
-      "max": 9275,
-      "min": 8900,
-      "modal": 9225,
-      "vs": 0
-    },
-    {
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "hisar",
-      "max": 9275,
-      "min": 8900,
-      "modal": 9225,
-      "variety": "American"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "mandi": "hisar",
-      "max": 5350,
-      "min": 5200,
-      "modal": 5250,
-      "vs": 0
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "hisar",
-      "max": 5350,
-      "min": 5200,
-      "modal": 5250,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "hisar",
-      "max": 9900,
-      "min": 9850,
-      "modal": 9880,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "hisar",
-      "max": 9900,
-      "min": 9850,
-      "modal": 9880,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arhar",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 8395,
-      "min": 7105,
-      "modal": 8395,
-      "vs": 0
-    },
-    {
-      "crop": "arhar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 8395,
-      "min": 7105,
-      "modal": 8395,
-      "variety": "Arhar Dal(Tur)"
-    },
-    {
-      "arrivals": "high",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 3200,
-      "min": 3200,
-      "modal": 3200,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "indore",
-      "max": 3200,
-      "min": 3200,
-      "modal": 3200,
-      "variety": "Wheat"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 17700,
-      "min": 132,
-      "modal": 4000,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 4000,
-      "min": 4000,
-      "modal": 4000,
-      "variety": "Desi"
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 17700,
-      "min": 132,
-      "modal": 4000,
-      "variety": "Garlic"
-    },
-    {
-      "arrivals": "high",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 2735,
-      "min": 2700,
-      "modal": 2735,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 2735,
-      "min": 2700,
-      "modal": 2735,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "low",
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 4492,
-      "min": 3050,
-      "modal": 4492,
-      "vs": 0
-    },
-    {
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 4492,
-      "min": 3050,
-      "modal": 4492,
-      "variety": "Masur Dal"
-    },
-    {
-      "arrivals": "med",
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 18890,
-      "min": 13090,
-      "modal": 15000,
-      "vs": 0
-    },
-    {
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 18890,
-      "min": 13090,
-      "modal": 15000,
-      "variety": "Bold"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moong",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 7650,
-      "min": 4905,
-      "modal": 7650,
-      "vs": 0
-    },
-    {
-      "crop": "moong",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 7650,
-      "min": 4905,
-      "modal": 7650,
-      "variety": "Green (Whole)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 2370,
-      "min": 890,
-      "modal": 2187,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 2348,
-      "min": 353,
-      "modal": 2304,
-      "variety": "Onion"
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 2370,
-      "min": 890,
-      "modal": 2187,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "high",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 7335,
-      "min": 2500,
-      "modal": 7095,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 7335,
-      "min": 2500,
-      "modal": 7095,
-      "variety": "Soyabeen"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "indore",
-      "max": 7900,
-      "min": 6495,
-      "modal": 7900,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "indore",
-      "max": 7900,
-      "min": 6495,
-      "modal": 7900,
-      "variety": "Urda/Urd"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "jaipur",
-      "max": 1800,
-      "min": 1600,
-      "modal": 1700,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jaipur",
-      "max": 1800,
-      "min": 1600,
-      "modal": 1700,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "jaipur",
-      "max": 2630,
-      "min": 2470,
-      "modal": 2550,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jaipur",
-      "max": 2630,
-      "min": 2470,
-      "modal": 2550,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "low",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "jaipur",
-      "max": 7050,
-      "min": 6271,
-      "modal": 6660,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jaipur",
-      "max": 7050,
-      "min": 6271,
-      "modal": 6660,
-      "variety": "999"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jau",
-      "date": "2026-12-16",
-      "mandi": "jaipur",
-      "max": 3000,
-      "min": 2700,
-      "modal": 2850,
-      "vs": 0
-    },
-    {
-      "crop": "jau",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jaipur",
-      "max": 3000,
-      "min": 2700,
-      "modal": 2850,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "jaipur",
-      "max": 3200,
-      "min": 2800,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jaipur",
-      "max": 3200,
-      "min": 2800,
-      "modal": 3000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "jaipur",
-      "max": 9000,
-      "min": 8800,
-      "modal": 8900,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jaipur",
-      "max": 9000,
-      "min": 8800,
-      "modal": 8900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "jaipur",
-      "max": 1400,
-      "min": 1000,
-      "modal": 1200,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jaipur",
-      "max": 1400,
-      "min": 1000,
-      "modal": 1200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "mandi": "jalore",
-      "max": 6000,
-      "min": 5000,
-      "modal": 5500,
-      "vs": 0
-    },
-    {
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jalore",
-      "max": 6000,
-      "min": 5000,
-      "modal": 5500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "haldi",
-      "date": "2026-12-16",
-      "mandi": "jalore",
-      "max": 4500,
-      "min": 4000,
-      "modal": 4300,
-      "vs": 0
-    },
-    {
-      "crop": "haldi",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jalore",
-      "max": 4500,
-      "min": 4000,
-      "modal": 4300,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "mandi": "jalore",
-      "max": 3000,
-      "min": 2500,
-      "modal": 2800,
-      "vs": 0
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jalore",
-      "max": 3000,
-      "min": 2500,
-      "modal": 2800,
-      "variety": "Coriander"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "mandi": "jalore",
-      "max": 4000,
-      "min": 3500,
-      "modal": 3800,
-      "vs": 0
-    },
-    {
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jalore",
-      "max": 4000,
-      "min": 3500,
-      "modal": 3800,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-methi",
-      "date": "2026-12-16",
-      "mandi": "jalore",
-      "max": 2000,
-      "min": 1500,
-      "modal": 1800,
-      "vs": 0
-    },
-    {
-      "crop": "hari-methi",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jalore",
-      "max": 2000,
-      "min": 1500,
-      "modal": 1800,
-      "variety": "Methi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "mandi": "jalore",
-      "max": 3500,
-      "min": 3000,
-      "modal": 3300,
-      "vs": 0
-    },
-    {
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jalore",
-      "max": 3500,
-      "min": 3000,
-      "modal": 3300,
-      "variety": "Green Chilly"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "jalore",
-      "max": 1800,
-      "min": 1500,
-      "modal": 1600,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "jalore",
-      "max": 1800,
-      "min": 1500,
-      "modal": 1600,
-      "variety": "Tomato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "kanpur",
-      "max": 2450,
-      "min": 2450,
-      "modal": 2450,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "kanpur",
-      "max": 2450,
-      "min": 2450,
-      "modal": 2450,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "mandi": "kanpur",
-      "max": 2450,
-      "min": 2450,
-      "modal": 2450,
-      "vs": 0
-    },
-    {
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "kanpur",
-      "max": 2450,
-      "min": 2450,
-      "modal": 2450,
-      "variety": "Common"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "mandi": "kanpur",
-      "max": 8500,
-      "min": 8500,
-      "modal": 8500,
-      "vs": 0
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "kanpur",
-      "max": 8500,
-      "min": 8500,
-      "modal": 8500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "kanpur",
-      "max": 2100,
-      "min": 2100,
-      "modal": 2100,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "kanpur",
-      "max": 2100,
-      "min": 2100,
-      "modal": 2100,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "alsi",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 10800,
-      "min": 10800,
-      "modal": 10800,
-      "vs": 0
-    },
-    {
-      "crop": "alsi",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 10800,
-      "min": 10800,
-      "modal": 10800,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 2561,
-      "min": 2561,
-      "modal": 2561,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 2561,
-      "min": 2561,
-      "modal": 2561,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 6500,
-      "min": 6500,
-      "modal": 6500,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 6500,
-      "min": 6500,
-      "modal": 6500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "low",
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 4500,
-      "min": 4500,
-      "modal": 4500,
-      "vs": 0
-    },
-    {
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 4500,
-      "min": 4500,
-      "modal": 4500,
-      "variety": "Basmati"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 13000,
-      "min": 13000,
-      "modal": 13000,
-      "vs": 0
-    },
-    {
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 13000,
-      "min": 13000,
-      "modal": 13000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 2950,
-      "min": 2950,
-      "modal": 2950,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 2950,
-      "min": 2950,
-      "modal": 2950,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jau",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 2930,
-      "min": 2930,
-      "modal": 2930,
-      "vs": 0
-    },
-    {
-      "crop": "jau",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 2930,
-      "min": 2930,
-      "modal": 2930,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "low",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 11000,
-      "min": 11000,
-      "modal": 11000,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 11000,
-      "min": 11000,
-      "modal": 11000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "low",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 2650,
-      "min": 2650,
-      "modal": 2650,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 2650,
-      "min": 2650,
-      "modal": 2650,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "methi",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 7150,
-      "min": 7150,
-      "modal": 7150,
-      "vs": 0
-    },
-    {
-      "crop": "methi",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 7150,
-      "min": 7150,
-      "modal": 7150,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moong",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 6800,
-      "min": 6800,
-      "modal": 6800,
-      "vs": 0
-    },
-    {
-      "crop": "moong",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 6800,
-      "min": 6800,
-      "modal": 6800,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "high",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 8800,
-      "min": 8800,
-      "modal": 8800,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 8800,
-      "min": 8800,
-      "modal": 8800,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "low",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 7250,
-      "min": 7250,
-      "modal": 7250,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 7250,
-      "min": 7250,
-      "modal": 7250,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "low",
-      "crop": "til",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 13500,
-      "min": 13500,
-      "modal": 13500,
-      "vs": 0
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 13500,
-      "min": 13500,
-      "modal": 13500,
-      "variety": "Sesame"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "kota",
-      "max": 7900,
-      "min": 7900,
-      "modal": 7900,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "kota",
-      "max": 7900,
-      "min": 7900,
-      "modal": 7900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "mandi": "lucknow",
-      "max": 4000,
-      "min": 4000,
-      "modal": 4000,
-      "vs": 0
-    },
-    {
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "lucknow",
-      "max": 4000,
-      "min": 4000,
-      "modal": 4000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "mandi": "lucknow",
-      "max": 9000,
-      "min": 9000,
-      "modal": 9000,
-      "vs": 0
-    },
-    {
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "lucknow",
-      "max": 9000,
-      "min": 9000,
-      "modal": 9000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "mainpuri",
-      "max": 500,
-      "min": 500,
-      "modal": 500,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mainpuri",
-      "max": 500,
-      "min": 500,
-      "modal": 500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "alsi",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 9000,
-      "min": 9000,
-      "modal": 9000,
-      "vs": 0
-    },
-    {
-      "crop": "alsi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 9000,
-      "min": 9000,
-      "modal": 9000,
-      "variety": "Flaxseed"
-    },
-    {
-      "crop": "alsi",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 10151,
-      "min": 5900,
-      "modal": 9700,
-      "variety": "Flaxseed"
-    },
-    {
-      "arrivals": "med",
-      "crop": "asaliya",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 7195,
-      "min": 6421,
-      "modal": 7195,
-      "vs": 0
-    },
-    {
-      "crop": "asaliya",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 7195,
-      "min": 6421,
-      "modal": 7195,
-      "variety": "Asalia"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 6781,
-      "min": 6781,
-      "modal": 6781,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 8900,
-      "min": 5001,
-      "modal": 8900,
-      "variety": "Chana Kabuli"
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 6781,
-      "min": 6781,
-      "modal": 6781,
-      "variety": "Gram"
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 7040,
-      "min": 3799,
-      "modal": 6300,
-      "variety": "Gram"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 3182,
-      "min": 3182,
-      "modal": 3182,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 3182,
-      "min": 3182,
-      "modal": 3182,
-      "variety": "Wheat"
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 3453,
-      "min": 1800,
-      "modal": 3253,
-      "variety": "Wheat"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 14990,
-      "min": 2700,
-      "modal": 11000,
-      "vs": 0
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 14990,
-      "min": 2700,
-      "modal": 11000,
-      "variety": "Coriander"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 3305,
-      "min": 2500,
-      "modal": 3305,
-      "vs": 0
-    },
-    {
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 3305,
-      "min": 2500,
-      "modal": 3305,
-      "variety": "Pea"
-    },
-    {
-      "arrivals": "med",
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 16101,
-      "min": 11300,
-      "modal": 12701,
-      "vs": 0
-    },
-    {
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 16101,
-      "min": 11300,
-      "modal": 12701,
-      "variety": "Isabgol"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jau",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 2001,
-      "min": 2001,
-      "modal": 2001,
-      "vs": 0
-    },
-    {
-      "crop": "jau",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 2001,
-      "min": 2001,
-      "modal": 2001,
-      "variety": "Barley"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kalonji",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 24180,
-      "min": 10500,
-      "modal": 24180,
-      "vs": 0
-    },
-    {
-      "crop": "kalonji",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 24180,
-      "min": 10500,
-      "modal": 24180,
-      "variety": "Kalonji/Nigella"
-    },
-    {
-      "arrivals": "high",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 26900,
-      "min": 3600,
-      "modal": 5800,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 26900,
-      "min": 3600,
-      "modal": 5800,
-      "variety": "Garlic"
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 22800,
-      "min": 2001,
-      "modal": 8000,
-      "variety": "Garlic"
-    },
-    {
-      "arrivals": "med",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 2748,
-      "min": 2001,
-      "modal": 2701,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 2748,
-      "min": 2001,
-      "modal": 2701,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 5650,
-      "min": 2500,
-      "modal": 5551,
-      "vs": 0
-    },
-    {
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 5650,
-      "min": 2500,
-      "modal": 5551,
-      "variety": "Masur Dal"
-    },
-    {
-      "arrivals": "med",
-      "crop": "methi",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 8000,
-      "min": 4380,
-      "modal": 7200,
-      "vs": 0
-    },
-    {
-      "crop": "methi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 8000,
-      "min": 4380,
-      "modal": 7200,
-      "variety": "Methiseeds"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 7600,
-      "min": 2500,
-      "modal": 6700,
-      "vs": 0
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 7600,
-      "min": 2500,
-      "modal": 6700,
-      "variety": "Big (With Shell)"
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 9481,
-      "min": 5100,
-      "modal": 6700,
-      "variety": "Big (With Shell)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 2001,
-      "min": 100,
-      "modal": 1500,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 2001,
-      "min": 100,
-      "modal": 1500,
-      "variety": "Onion"
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 2361,
-      "min": 252,
-      "modal": 1500,
-      "variety": "Onion"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 8340,
-      "min": 6852,
-      "modal": 8201,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 8340,
-      "min": 6852,
-      "modal": 8201,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 7280,
-      "min": 1201,
-      "modal": 6800,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 7280,
-      "min": 1201,
-      "modal": 6800,
-      "variety": "Soyabeen"
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 7300,
-      "min": 2400,
-      "modal": 7000,
-      "variety": "Soyabeen"
-    },
-    {
-      "arrivals": "med",
-      "crop": "til",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 14900,
-      "min": 8401,
-      "modal": 14900,
-      "vs": 0
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mandsaur",
-      "max": 15299,
-      "min": 15299,
-      "modal": 15299,
-      "variety": "Sesame"
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 14900,
-      "min": 8401,
-      "modal": 14900,
-      "variety": "Sesame"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "mandsaur",
-      "max": 7921,
-      "min": 4100,
-      "modal": 7451,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "mandsaur",
-      "max": 7921,
-      "min": 4100,
-      "modal": 7451,
-      "variety": "Urda/Urd"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "mathania",
-      "max": 2700,
-      "min": 2600,
-      "modal": 2650,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mathania",
-      "max": 2700,
-      "min": 2600,
-      "modal": 2650,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "mathania",
-      "max": 2900,
-      "min": 2700,
-      "modal": 2800,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mathania",
-      "max": 2900,
-      "min": 2700,
-      "modal": 2800,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "mandi": "mathania",
-      "max": 12000,
-      "min": 10000,
-      "modal": 11000,
-      "vs": 0
-    },
-    {
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mathania",
-      "max": 12000,
-      "min": 10000,
-      "modal": 11000,
-      "variety": "Isabgul (Psyllium)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "mandi": "mathania",
-      "max": 23000,
-      "min": 21000,
-      "modal": 22000,
-      "vs": 0
-    },
-    {
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mathania",
-      "max": 23000,
-      "min": 21000,
-      "modal": 22000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "mandi": "mathania",
-      "max": 7500,
-      "min": 7000,
-      "modal": 7250,
-      "vs": 0
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mathania",
-      "max": 7500,
-      "min": 7000,
-      "modal": 7250,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "mathura",
-      "max": 700,
-      "min": 700,
-      "modal": 700,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mathura",
-      "max": 700,
-      "min": 700,
-      "modal": 700,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "mandi": "mathura",
-      "max": 3000,
-      "min": 1800,
-      "modal": 2280,
-      "vs": 0
-    },
-    {
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mathura",
-      "max": 3000,
-      "min": 1800,
-      "modal": 2280,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "mathura",
-      "max": 16000,
-      "min": 16000,
-      "modal": 16000,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "mathura",
-      "max": 16000,
-      "min": 16000,
-      "modal": 16000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "mandi": "mehsana",
-      "max": 7660,
-      "min": 7595,
-      "modal": 7630,
-      "vs": 0
-    },
-    {
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mehsana",
-      "max": 7660,
-      "min": 7595,
-      "modal": 7630,
-      "variety": "Castor seed"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "mehsana",
-      "max": 2625,
-      "min": 2625,
-      "modal": 2625,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mehsana",
-      "max": 2625,
-      "min": 2625,
-      "modal": 2625,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "mehsana",
-      "max": 3090,
-      "min": 2825,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mehsana",
-      "max": 3090,
-      "min": 2825,
-      "modal": 3000,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "mehsana",
-      "max": 8250,
-      "min": 8180,
-      "modal": 8200,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "mehsana",
-      "max": 8250,
-      "min": 8180,
-      "modal": 8200,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 7500,
-      "min": 7500,
-      "modal": 7500,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 7500,
-      "min": 7500,
-      "modal": 7500,
-      "variety": "Chana Kabuli"
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 8500,
-      "min": 5300,
-      "modal": 8300,
-      "variety": "Dollar Gram"
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 7050,
-      "min": 2000,
-      "modal": 7000,
-      "variety": "Gram"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 3711,
-      "min": 2600,
-      "modal": 3180,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 3711,
-      "min": 2600,
-      "modal": 3180,
-      "variety": "Wheat"
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "neemuch",
-      "max": 3695,
-      "min": 3695,
-      "modal": 3695,
-      "variety": "Wheat"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 10250,
-      "min": 9600,
-      "modal": 10250,
-      "vs": 0
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 13881,
-      "min": 12500,
-      "modal": 13881,
-      "variety": "Coriander"
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "neemuch",
-      "max": 10250,
-      "min": 9600,
-      "modal": 10250,
-      "variety": "Coriander"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 4100,
-      "min": 4100,
-      "modal": 4100,
-      "vs": 0
-    },
-    {
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 4100,
-      "min": 4100,
-      "modal": 4100,
-      "variety": "Pea"
-    },
-    {
-      "arrivals": "med",
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 16651,
-      "min": 12000,
-      "modal": 16651,
-      "vs": 0
-    },
-    {
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 16651,
-      "min": 12000,
-      "modal": 16651,
-      "variety": "Isabgol"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jau",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 3042,
-      "min": 2100,
-      "modal": 3042,
-      "vs": 0
-    },
-    {
-      "crop": "jau",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 3042,
-      "min": 2100,
-      "modal": 3042,
-      "variety": "Barley"
-    },
-    {
-      "arrivals": "high",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 11900,
-      "min": 4900,
-      "modal": 11900,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 6001,
-      "min": 1850,
-      "modal": 5900,
-      "variety": "Average"
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "neemuch",
-      "max": 13400,
-      "min": 8000,
-      "modal": 13400,
-      "variety": "Average"
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "neemuch",
-      "max": 11900,
-      "min": 4900,
-      "modal": 11900,
-      "variety": "Garlic"
-    },
-    {
-      "arrivals": "med",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 2759,
-      "min": 2649,
-      "modal": 2735,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 2759,
-      "min": 2649,
-      "modal": 2735,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 6201,
-      "min": 4901,
-      "modal": 6201,
-      "vs": 0
-    },
-    {
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 6201,
-      "min": 4901,
-      "modal": 6201,
-      "variety": "Masur Dal"
-    },
-    {
-      "arrivals": "med",
-      "crop": "methi",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 8612,
-      "min": 6200,
-      "modal": 7315,
-      "vs": 0
-    },
-    {
-      "crop": "methi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 8612,
-      "min": 6200,
-      "modal": 7315,
-      "variety": "Methiseeds"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moong",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 6611,
-      "min": 6280,
-      "modal": 6611,
-      "vs": 0
-    },
-    {
-      "crop": "moong",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 6611,
-      "min": 6280,
-      "modal": 6611,
-      "variety": "Green (Whole)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 1400,
-      "min": 790,
-      "modal": 1400,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 1400,
-      "min": 790,
-      "modal": 1400,
-      "variety": "Red"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 8620,
-      "min": 3000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 8620,
-      "min": 3000,
-      "modal": 8000,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 7288,
-      "min": 7288,
-      "modal": 7288,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "neemuch",
-      "max": 7288,
-      "min": 7288,
-      "modal": 7288,
-      "variety": "Soyabeen"
-    },
-    {
-      "arrivals": "med",
-      "crop": "til",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 14481,
-      "min": 2100,
-      "modal": 14481,
-      "vs": 0
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 14481,
-      "min": 2100,
-      "modal": 14481,
-      "variety": "Sesame"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "neemuch",
-      "max": 8550,
-      "min": 5000,
-      "modal": 6500,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "neemuch",
-      "max": 8550,
-      "min": 5000,
-      "modal": 6500,
-      "variety": "Urda/Urd"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 1300,
-      "min": 600,
-      "modal": 900,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 1300,
-      "min": 600,
-      "modal": 900,
-      "variety": "Potato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 2600,
-      "min": 1500,
-      "modal": 2000,
-      "vs": 0
-    },
-    {
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 2600,
-      "min": 1500,
-      "modal": 2000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "anar",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 9800,
-      "min": 6000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "anar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 9800,
-      "min": 6000,
-      "modal": 8000,
-      "variety": "Pomogranate"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 5601,
-      "min": 5000,
-      "modal": 5300,
-      "vs": 0
-    },
-    {
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 5601,
-      "min": 5000,
-      "modal": 5300,
-      "variety": "1121"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kela",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 2700,
-      "min": 2000,
-      "modal": 2300,
-      "vs": 0
-    },
-    {
-      "crop": "kela",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 2700,
-      "min": 2000,
-      "modal": 2300,
-      "variety": "Banana - Ripe"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 3000,
-      "min": 2000,
-      "modal": 2600,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 3000,
-      "min": 2000,
-      "modal": 2600,
-      "variety": "Onion"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 11000,
-      "min": 4000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 11000,
-      "min": 4000,
-      "modal": 8000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "panipat",
-      "max": 1400,
-      "min": 1000,
-      "modal": 1200,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "panipat",
-      "max": 1400,
-      "min": 1000,
-      "modal": 1200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 7670,
-      "min": 7550,
-      "modal": 7670,
-      "vs": 0
-    },
-    {
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 7670,
-      "min": 7550,
-      "modal": 7670,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 3055,
-      "min": 2600,
-      "modal": 2900,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 3055,
-      "min": 2600,
-      "modal": 2900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 3305,
-      "min": 2750,
-      "modal": 3050,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 3305,
-      "min": 2750,
-      "modal": 3050,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 15900,
-      "min": 15900,
-      "modal": 15900,
-      "vs": 0
-    },
-    {
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 15900,
-      "min": 15900,
-      "modal": 15900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 24625,
-      "min": 17500,
-      "modal": 23300,
-      "vs": 0
-    },
-    {
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 24625,
-      "min": 17500,
-      "modal": 23300,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 6100,
-      "min": 3250,
-      "modal": 5000,
-      "vs": 0
-    },
-    {
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 6100,
-      "min": 3250,
-      "modal": 5000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 9870,
-      "min": 8750,
-      "modal": 9325,
-      "vs": 0
-    },
-    {
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 9870,
-      "min": 8750,
-      "modal": 9325,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moong",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 8000,
-      "min": 8000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "moong",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 8000,
-      "min": 8000,
-      "modal": 8000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 8350,
-      "min": 7850,
-      "modal": 8200,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 8350,
-      "min": 7850,
-      "modal": 8200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sua",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 9625,
-      "min": 8500,
-      "modal": 9500,
-      "vs": 0
-    },
-    {
-      "crop": "sua",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 9625,
-      "min": 8500,
-      "modal": 9500,
-      "variety": "Suva (Dill Seed)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "til",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 14500,
-      "min": 13350,
-      "modal": 13900,
-      "vs": 0
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 14500,
-      "min": 13350,
-      "modal": 13900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "patan",
-      "max": 9255,
-      "min": 7705,
-      "modal": 8500,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "patan",
-      "max": 9255,
-      "min": 7705,
-      "modal": 8500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 1360,
-      "min": 325,
-      "modal": 840,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 1360,
-      "min": 325,
-      "modal": 840,
-      "variety": "Potato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 6110,
-      "min": 4605,
-      "modal": 5355,
-      "vs": 0
-    },
-    {
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 6110,
-      "min": 4605,
-      "modal": 5355,
-      "variety": "Green Ginger"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 7405,
-      "min": 5000,
-      "modal": 7300,
-      "vs": 0
-    },
-    {
-      "crop": "arandi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 7405,
-      "min": 5000,
-      "modal": 7300,
-      "variety": "Castor seed"
-    },
-    {
-      "arrivals": "med",
-      "crop": "arhar",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 10300,
-      "min": 6700,
-      "modal": 7900,
-      "vs": 0
-    },
-    {
-      "crop": "arhar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 10300,
-      "min": 6700,
-      "modal": 7900,
-      "variety": "Arhar (Whole)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 2605,
-      "min": 2255,
-      "modal": 2375,
-      "vs": 0
-    },
-    {
-      "crop": "bajra",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 2605,
-      "min": 2255,
-      "modal": 2375,
-      "variety": "Deshi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 7475,
-      "min": 6100,
-      "modal": 7325,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 7475,
-      "min": 6100,
-      "modal": 7325,
-      "variety": "Desi (Whole)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 14755,
-      "min": 13600,
-      "modal": 14300,
-      "vs": 0
-    },
-    {
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 14900,
-      "min": 13875,
-      "modal": 14500,
-      "variety": "A-1, Green"
-    },
-    {
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 14755,
-      "min": 13600,
-      "modal": 14300,
-      "variety": "Coriander Seed"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 3150,
-      "min": 2740,
-      "modal": 2975,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 3150,
-      "min": 2740,
-      "modal": 2975,
-      "variety": "Lokwan"
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 3355,
-      "min": 2770,
-      "modal": 3060,
-      "variety": "Sharbati"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 2050,
-      "min": 1215,
-      "modal": 1630,
-      "vs": 0
-    },
-    {
-      "crop": "hara-dhaniya",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 2050,
-      "min": 1215,
-      "modal": 1630,
-      "variety": "Coriander"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 2280,
-      "min": 1125,
-      "modal": 1700,
-      "vs": 0
-    },
-    {
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 2280,
-      "min": 1125,
-      "modal": 1700,
-      "variety": "Green Chilly"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 24605,
-      "min": 22005,
-      "modal": 24000,
-      "vs": 0
-    },
-    {
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 24605,
-      "min": 22005,
-      "modal": 24000,
-      "variety": "Cummin Seed(Jeera)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 3250,
-      "min": 1800,
-      "modal": 2625,
-      "vs": 0
-    },
-    {
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 6650,
-      "min": 5105,
-      "modal": 6200,
-      "variety": "Jowar ( White)"
-    },
-    {
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 3250,
-      "min": 1800,
-      "modal": 2625,
-      "variety": "Jowar (Yellow)"
-    },
-    {
-      "arrivals": "high",
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 9875,
-      "min": 8800,
-      "modal": 9490,
-      "vs": 0
-    },
-    {
-      "crop": "kapas",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 9875,
-      "min": 8800,
-      "modal": 9490,
-      "variety": "Narma BT Cotton"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 12500,
-      "min": 5750,
-      "modal": 8400,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 12500,
-      "min": 5750,
-      "modal": 8400,
-      "variety": "Garlic"
-    },
-    {
-      "arrivals": "med",
-      "crop": "methi",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 8250,
-      "min": 2775,
-      "modal": 7500,
-      "vs": 0
-    },
-    {
-      "crop": "methi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 8250,
-      "min": 2775,
-      "modal": 7500,
-      "variety": "Methiseeds"
-    },
-    {
-      "arrivals": "med",
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 25000,
-      "min": 15500,
-      "modal": 20750,
-      "vs": 0
-    },
-    {
-      "crop": "mirch",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 25000,
-      "min": 15500,
-      "modal": 20750,
-      "variety": "Dry Chillies"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moong",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 8875,
-      "min": 6350,
-      "modal": 8105,
-      "vs": 0
-    },
-    {
-      "crop": "moong",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 8875,
-      "min": 6350,
-      "modal": 8105,
-      "variety": "Green (Whole)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 8345,
-      "min": 6075,
-      "modal": 7875,
-      "vs": 0
-    },
-    {
-      "crop": "moongphali",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 8345,
-      "min": 6075,
-      "modal": 7875,
-      "variety": "Bold"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 1800,
-      "min": 675,
-      "modal": 1400,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 1800,
-      "min": 675,
-      "modal": 1400,
-      "variety": "Onion"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 8150,
-      "min": 6750,
-      "modal": 7500,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 8150,
-      "min": 6750,
-      "modal": 7500,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 7240,
-      "min": 6770,
-      "modal": 7120,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 7240,
-      "min": 6770,
-      "modal": 7120,
-      "variety": "Soyabeen"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "rajkot",
-      "max": 9500,
-      "min": 7650,
-      "modal": 8850,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "rajkot",
-      "max": 9500,
-      "min": 7650,
-      "modal": 8850,
-      "variety": "Black Gram (Whole)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 6730,
-      "min": 6000,
-      "modal": 6200,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 6730,
-      "min": 6000,
-      "modal": 6200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 14701,
-      "min": 8500,
-      "modal": 13000,
-      "vs": 0
-    },
-    {
-      "crop": "dhaniya",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 14701,
-      "min": 8500,
-      "modal": 13000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 3100,
-      "min": 2441,
-      "modal": 2794,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 3100,
-      "min": 2441,
-      "modal": 2794,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 7497,
-      "min": 7391,
-      "modal": 7480,
-      "vs": 0
-    },
-    {
-      "crop": "jowar",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 7497,
-      "min": 7391,
-      "modal": 7480,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 11878,
-      "min": 11878,
-      "modal": 11878,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 11878,
-      "min": 11878,
-      "modal": 11878,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 2711,
-      "min": 2540,
-      "modal": 2660,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 2711,
-      "min": 2540,
-      "modal": 2660,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 5050,
-      "min": 5050,
-      "modal": 5050,
-      "vs": 0
-    },
-    {
-      "crop": "masoor",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 5050,
-      "min": 5050,
-      "modal": 5050,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 8750,
-      "min": 7401,
-      "modal": 7891,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 8750,
-      "min": 7401,
-      "modal": 7891,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 7450,
-      "min": 6500,
-      "modal": 7220,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 7450,
-      "min": 6500,
-      "modal": 7220,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "ramganj",
-      "max": 7791,
-      "min": 4500,
-      "modal": 7251,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "ramganj",
-      "max": 7791,
-      "min": 4500,
-      "modal": 7251,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "ratlam",
-      "max": 7801,
-      "min": 6775,
-      "modal": 7801,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ratlam",
-      "max": 10065,
-      "min": 7400,
-      "modal": 10065,
-      "variety": "Dollar Gram"
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ratlam",
-      "max": 7801,
-      "min": 6775,
-      "modal": 7801,
-      "variety": "Gram"
-    },
-    {
-      "arrivals": "med",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "ratlam",
-      "max": 3399,
-      "min": 2641,
-      "modal": 3199,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ratlam",
-      "max": 3399,
-      "min": 2641,
-      "modal": 3199,
-      "variety": "Wheat"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "mandi": "ratlam",
-      "max": 3642,
-      "min": 3642,
-      "modal": 3642,
-      "vs": 0
-    },
-    {
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ratlam",
-      "max": 3642,
-      "min": 3642,
-      "modal": 3642,
-      "variety": "Pea"
-    },
-    {
-      "arrivals": "med",
-      "crop": "makka",
-      "date": "2026-12-16",
-      "mandi": "ratlam",
-      "max": 2877,
-      "min": 2740,
-      "modal": 2750,
-      "vs": 0
-    },
-    {
-      "crop": "makka",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ratlam",
-      "max": 2877,
-      "min": 2740,
-      "modal": 2750,
-      "variety": "Local"
-    },
-    {
-      "arrivals": "med",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "ratlam",
-      "max": 7461,
-      "min": 3501,
-      "modal": 6950,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ratlam",
-      "max": 7461,
-      "min": 3501,
-      "modal": 6950,
-      "variety": "Soyabeen"
-    },
-    {
-      "arrivals": "med",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "ratlam",
-      "max": 7200,
-      "min": 7200,
-      "modal": 7200,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ratlam",
-      "max": 7200,
-      "min": 7200,
-      "modal": 7200,
-      "variety": "Urda/Urd"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "rohtak",
-      "max": 1000,
-      "min": 500,
-      "modal": 700,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "rohtak",
-      "max": 1000,
-      "min": 500,
-      "modal": 700,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "mandi": "rohtak",
-      "max": 3000,
-      "min": 1500,
-      "modal": 2000,
-      "vs": 0
-    },
-    {
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "rohtak",
-      "max": 3000,
-      "min": 1500,
-      "modal": 2000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "anar",
-      "date": "2026-12-16",
-      "mandi": "rohtak",
-      "max": 11000,
-      "min": 7000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "anar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "rohtak",
-      "max": 11000,
-      "min": 7000,
-      "modal": 8000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kela",
-      "date": "2026-12-16",
-      "mandi": "rohtak",
-      "max": 2000,
-      "min": 1800,
-      "modal": 2000,
-      "vs": 0
-    },
-    {
-      "crop": "kela",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "rohtak",
-      "max": 2000,
-      "min": 1800,
-      "modal": 2000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "rohtak",
-      "max": 3500,
-      "min": 1500,
-      "modal": 2000,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "rohtak",
-      "max": 3500,
-      "min": 1500,
-      "modal": 2000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "rohtak",
-      "max": 10000,
-      "min": 7000,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "rohtak",
-      "max": 10000,
-      "min": 7000,
-      "modal": 8000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "rohtak",
-      "max": 2500,
-      "min": 1500,
-      "modal": 2000,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "rohtak",
-      "max": 2500,
-      "min": 1500,
-      "modal": 2000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 1200,
-      "min": 562,
-      "modal": 900,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 1200,
-      "min": 562,
-      "modal": 900,
-      "variety": "Potato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 6800,
-      "min": 6000,
-      "modal": 6500,
-      "vs": 0
-    },
-    {
-      "crop": "adrak",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "shahabad",
-      "max": 6800,
-      "min": 6000,
-      "modal": 6500,
-      "variety": "Vegitable-fresh"
-    },
-    {
-      "arrivals": "med",
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 5500,
-      "min": 2500,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 5500,
-      "min": 2500,
-      "modal": 3000,
-      "variety": "Guava"
-    },
-    {
-      "arrivals": "med",
-      "crop": "anar",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 9000,
-      "min": 5635,
-      "modal": 8000,
-      "vs": 0
-    },
-    {
-      "crop": "anar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 9000,
-      "min": 5635,
-      "modal": 8000,
-      "variety": "Pomogranate"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 3200,
-      "min": 2200,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 3200,
-      "min": 2200,
-      "modal": 3000,
-      "variety": "Peas Wet"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 3500,
-      "min": 2500,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "hari-mirch",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 3500,
-      "min": 2500,
-      "modal": 3000,
-      "variety": "Green Chilly"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kela",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 3500,
-      "min": 2800,
-      "modal": 3300,
-      "vs": 0
-    },
-    {
-      "crop": "kela",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 3500,
-      "min": 2800,
-      "modal": 3300,
-      "variety": "Medium"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 19900,
-      "min": 7000,
-      "modal": 13300,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "Local",
-      "mandi": "shahabad",
-      "max": 19900,
-      "min": 7000,
-      "modal": 13300,
-      "variety": "Garlic"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 3000,
-      "min": 2000,
-      "modal": 2200,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 3000,
-      "min": 2000,
-      "modal": 2200,
-      "variety": "Onion"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 10000,
-      "min": 4500,
-      "modal": 7000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 10000,
-      "min": 4500,
-      "modal": 7000,
-      "variety": "Apple"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "shahabad",
-      "max": 1800,
-      "min": 1000,
-      "modal": 1500,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "shahabad",
-      "max": 1800,
-      "min": 1000,
-      "modal": 1500,
-      "variety": "Tomato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 1410,
-      "min": 1000,
-      "modal": 1200,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "sonepat",
-      "max": 1410,
-      "min": 1000,
-      "modal": 1200,
-      "variety": "Desi"
-    },
-    {
-      "arrivals": "med",
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 3900,
-      "min": 2500,
-      "modal": 3500,
-      "vs": 0
-    },
-    {
-      "crop": "amrood",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "sonepat",
-      "max": 3900,
-      "min": 2500,
-      "modal": 3500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "anar",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 8000,
-      "min": 6000,
-      "modal": 7000,
-      "vs": 0
-    },
-    {
-      "crop": "anar",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "sonepat",
-      "max": 8000,
-      "min": 6000,
-      "modal": 7000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 3000,
-      "min": 2500,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "hara-matar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "sonepat",
-      "max": 3000,
-      "min": 2500,
-      "modal": 3000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kela",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 3495,
-      "min": 3000,
-      "modal": 3200,
-      "vs": 0
-    },
-    {
-      "crop": "kela",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "sonepat",
-      "max": 3495,
-      "min": 3000,
-      "modal": 3200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 3505,
-      "min": 2500,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "sonepat",
-      "max": 3505,
-      "min": 2500,
-      "modal": 3000,
-      "variety": "Onion"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 12000,
-      "min": 8000,
-      "modal": 10000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "sonepat",
-      "max": 12000,
-      "min": 8000,
-      "modal": 10000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "sonepat",
-      "max": 2505,
-      "min": 2000,
-      "modal": 2500,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "sonepat",
-      "max": 2505,
-      "min": 2000,
-      "modal": 2500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "tarori",
-      "max": 1000,
-      "min": 800,
-      "modal": 900,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "tarori",
-      "max": 1000,
-      "min": 800,
-      "modal": 900,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "kela",
-      "date": "2026-12-16",
-      "mandi": "tarori",
-      "max": 2500,
-      "min": 2000,
-      "modal": 2200,
-      "vs": 0
-    },
-    {
-      "crop": "kela",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "tarori",
-      "max": 2500,
-      "min": 2000,
-      "modal": 2200,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "tarori",
-      "max": 3500,
-      "min": 2000,
-      "modal": 3000,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "tarori",
-      "max": 3500,
-      "min": 2000,
-      "modal": 3000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "seb",
-      "date": "2026-12-16",
-      "mandi": "tarori",
-      "max": 6000,
-      "min": 4000,
-      "modal": 5000,
-      "vs": 0
-    },
-    {
-      "crop": "seb",
-      "date": "2026-12-16",
-      "grade": "Medium",
-      "mandi": "tarori",
-      "max": 6000,
-      "min": 4000,
-      "modal": 5000,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "mandi": "tarori",
-      "max": 4000,
-      "min": 3000,
-      "modal": 3500,
-      "vs": 0
-    },
-    {
-      "crop": "tamatar",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "tarori",
-      "max": 4000,
-      "min": 3000,
-      "modal": 3500,
-      "variety": "Other"
-    },
-    {
-      "arrivals": "med",
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 1363,
-      "min": 160,
-      "modal": 1363,
-      "vs": 0
-    },
-    {
-      "crop": "aalu",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 1363,
-      "min": 160,
-      "modal": 1363,
-      "variety": "Potato"
-    },
-    {
-      "arrivals": "med",
-      "crop": "chana",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 10001,
-      "min": 7000,
-      "modal": 10001,
-      "vs": 0
-    },
-    {
-      "crop": "chana",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 10001,
-      "min": 7000,
-      "modal": 10001,
-      "variety": "Dollar Gram"
-    },
-    {
-      "arrivals": "med",
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 3500,
-      "min": 3050,
-      "modal": 3500,
-      "vs": 0
-    },
-    {
-      "crop": "dhan",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 3500,
-      "min": 3050,
-      "modal": 3500,
-      "variety": "Paddy"
-    },
-    {
-      "arrivals": "low",
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 3240,
-      "min": 2481,
-      "modal": 2735,
-      "vs": 0
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 3105,
-      "min": 3105,
-      "modal": 3105,
-      "variety": "Local"
-    },
-    {
-      "crop": "gehun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 3240,
-      "min": 2481,
-      "modal": 2735,
-      "variety": "Wheat"
-    },
-    {
-      "arrivals": "med",
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 15500,
-      "min": 500,
-      "modal": 5000,
-      "vs": 0
-    },
-    {
-      "crop": "lahsun",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 15500,
-      "min": 500,
-      "modal": 5000,
-      "variety": "Garlic"
-    },
-    {
-      "arrivals": "med",
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 1714,
-      "min": 1714,
-      "modal": 1714,
-      "vs": 0
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 1811,
-      "min": 1651,
-      "modal": 1811,
-      "variety": "Onion"
-    },
-    {
-      "crop": "pyaz",
-      "date": "2026-12-16",
-      "grade": "Non-FAQ",
-      "mandi": "ujjain",
-      "max": 1714,
-      "min": 1714,
-      "modal": 1714,
-      "variety": "Onion"
-    },
-    {
-      "arrivals": "high",
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 8447,
-      "min": 1911,
-      "modal": 7000,
-      "vs": 0
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 8447,
-      "min": 1911,
-      "modal": 7000,
-      "variety": "Soyabeen"
-    },
-    {
-      "crop": "soyabean",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 7373,
-      "min": 7227,
-      "modal": 7373,
-      "variety": "Yellow"
-    },
-    {
-      "arrivals": "low",
-      "crop": "urad",
-      "date": "2026-12-16",
-      "mandi": "ujjain",
-      "max": 7400,
-      "min": 4675,
-      "modal": 7400,
-      "vs": 0
-    },
-    {
-      "crop": "urad",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "ujjain",
-      "max": 7400,
-      "min": 4675,
-      "modal": 7400,
-      "variety": "Urda/Urd"
-    },
-    {
-      "arrivals": "med",
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "mandi": "unjha",
-      "max": 18900,
-      "min": 13375,
-      "modal": 16300,
-      "vs": 0
-    },
-    {
-      "crop": "isabgol",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "unjha",
-      "max": 18900,
-      "min": 13375,
-      "modal": 16300,
-      "variety": "Isabgul (Psyllium)"
-    },
-    {
-      "arrivals": "high",
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "mandi": "unjha",
-      "max": 26755,
-      "min": 22000,
-      "modal": 24500,
-      "vs": 0
-    },
-    {
-      "crop": "jeera",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "unjha",
-      "max": 26755,
-      "min": 22000,
-      "modal": 24500,
-      "variety": "Cummin Seed(Jeera)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "methi",
-      "date": "2026-12-16",
-      "mandi": "unjha",
-      "max": 7600,
-      "min": 7600,
-      "modal": 7600,
-      "vs": 0
-    },
-    {
-      "crop": "methi",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "unjha",
-      "max": 7600,
-      "min": 7600,
-      "modal": 7600,
-      "variety": "Methiseeds"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "mandi": "unjha",
-      "max": 8405,
-      "min": 8175,
-      "modal": 8200,
-      "vs": 0
-    },
-    {
-      "crop": "sarson",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "unjha",
-      "max": 8405,
-      "min": 8175,
-      "modal": 8200,
-      "variety": "Mustard"
-    },
-    {
-      "arrivals": "med",
-      "crop": "saunf",
-      "date": "2026-12-16",
-      "mandi": "unjha",
-      "max": 21650,
-      "min": 9000,
-      "modal": 13900,
-      "vs": 0
-    },
-    {
-      "crop": "saunf",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "unjha",
-      "max": 21650,
-      "min": 9000,
-      "modal": 13900,
-      "variety": "Soanf"
-    },
-    {
-      "arrivals": "med",
-      "crop": "sua",
-      "date": "2026-12-16",
-      "mandi": "unjha",
-      "max": 10650,
-      "min": 9400,
-      "modal": 10125,
-      "vs": 0
-    },
-    {
-      "crop": "sua",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "unjha",
-      "max": 10650,
-      "min": 9400,
-      "modal": 10125,
-      "variety": "Suva (Dill Seed)"
-    },
-    {
-      "arrivals": "med",
-      "crop": "til",
-      "date": "2026-12-16",
-      "mandi": "unjha",
-      "max": 14700,
-      "min": 14700,
-      "modal": 14700,
-      "vs": 0
-    },
-    {
-      "crop": "til",
-      "date": "2026-12-16",
-      "grade": "FAQ",
-      "mandi": "unjha",
-      "max": 14700,
-      "min": 14700,
-      "modal": 14700,
-      "variety": "White"
-    }
-  ],
   "2026-12-17": [
     {
       "arrivals": "low",
@@ -37744,6 +31802,1628 @@ MB.priceHistory = {
       "modal": 13850,
       "variety": "White"
     }
+  ],
+  "2026-12-26": [
+    {
+      "arrivals": "med",
+      "crop": "jowar",
+      "date": "2026-12-26",
+      "mandi": "amreli",
+      "max": 6000,
+      "min": 5850,
+      "modal": 6000,
+      "vs": 0
+    },
+    {
+      "crop": "jowar",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "amreli",
+      "max": 6000,
+      "min": 5850,
+      "modal": 6000,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "high",
+      "crop": "kapas",
+      "date": "2026-12-26",
+      "mandi": "amreli",
+      "max": 9950,
+      "min": 6250,
+      "modal": 9750,
+      "vs": 0
+    },
+    {
+      "crop": "kapas",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "amreli",
+      "max": 9950,
+      "min": 6250,
+      "modal": 9750,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "methi",
+      "date": "2026-12-26",
+      "mandi": "amreli",
+      "max": 7250,
+      "min": 5000,
+      "modal": 6625,
+      "vs": 0
+    },
+    {
+      "crop": "methi",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "amreli",
+      "max": 7250,
+      "min": 5000,
+      "modal": 6625,
+      "variety": "Methiseeds"
+    },
+    {
+      "arrivals": "high",
+      "crop": "moongphali",
+      "date": "2026-12-26",
+      "mandi": "amreli",
+      "max": 9575,
+      "min": 7000,
+      "modal": 9200,
+      "vs": 0
+    },
+    {
+      "crop": "moongphali",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "amreli",
+      "max": 9575,
+      "min": 7000,
+      "modal": 9200,
+      "variety": "Groundnut(Split)"
+    },
+    {
+      "arrivals": "med",
+      "crop": "soyabean",
+      "date": "2026-12-26",
+      "mandi": "amreli",
+      "max": 7300,
+      "min": 6275,
+      "modal": 7150,
+      "vs": 0
+    },
+    {
+      "crop": "soyabean",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "amreli",
+      "max": 7300,
+      "min": 6275,
+      "modal": 7150,
+      "variety": "Soyabeen"
+    },
+    {
+      "arrivals": "med",
+      "crop": "til",
+      "date": "2026-12-26",
+      "mandi": "amreli",
+      "max": 16025,
+      "min": 10750,
+      "modal": 15000,
+      "vs": 0
+    },
+    {
+      "crop": "til",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "amreli",
+      "max": 16025,
+      "min": 10750,
+      "modal": 15000,
+      "variety": "White"
+    },
+    {
+      "arrivals": "med",
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "mandi": "deesa",
+      "max": 3080,
+      "min": 2885,
+      "modal": 3000,
+      "vs": 0
+    },
+    {
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "deesa",
+      "max": 3080,
+      "min": 2885,
+      "modal": 3000,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "gwar",
+      "date": "2026-12-26",
+      "mandi": "deesa",
+      "max": 7505,
+      "min": 6950,
+      "modal": 7425,
+      "vs": 0
+    },
+    {
+      "crop": "gwar",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "deesa",
+      "max": 7505,
+      "min": 6950,
+      "modal": 7425,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "sarson",
+      "date": "2026-12-26",
+      "mandi": "deesa",
+      "max": 8055,
+      "min": 8000,
+      "modal": 8050,
+      "vs": 0
+    },
+    {
+      "crop": "sarson",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "deesa",
+      "max": 8055,
+      "min": 8000,
+      "modal": 8050,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hara-dhaniya",
+      "date": "2026-12-26",
+      "mandi": "ganaur",
+      "max": 2000,
+      "min": 1500,
+      "modal": 1800,
+      "vs": 0
+    },
+    {
+      "crop": "hara-dhaniya",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "ganaur",
+      "max": 2000,
+      "min": 1500,
+      "modal": 1800,
+      "variety": "Coriander"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hara-matar",
+      "date": "2026-12-26",
+      "mandi": "ganaur",
+      "max": 4000,
+      "min": 3000,
+      "modal": 3500,
+      "vs": 0
+    },
+    {
+      "crop": "hara-matar",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "ganaur",
+      "max": 4000,
+      "min": 3000,
+      "modal": 3500,
+      "variety": "Peas Wet"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "mandi": "ganaur",
+      "max": 4000,
+      "min": 3000,
+      "modal": 3500,
+      "vs": 0
+    },
+    {
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "ganaur",
+      "max": 4000,
+      "min": 3000,
+      "modal": 3500,
+      "variety": "Green Chilly"
+    },
+    {
+      "arrivals": "med",
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "mandi": "ganaur",
+      "max": 3000,
+      "min": 2500,
+      "modal": 2800,
+      "vs": 0
+    },
+    {
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "ganaur",
+      "max": 3000,
+      "min": 2500,
+      "modal": 2800,
+      "variety": "Onion"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "ganaur",
+      "max": 3000,
+      "min": 2000,
+      "modal": 2500,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "ganaur",
+      "max": 3000,
+      "min": 2000,
+      "modal": 2500,
+      "variety": "Tomato"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "goluwala",
+      "max": 1800,
+      "min": 1500,
+      "modal": 1800,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "Non-FAQ",
+      "mandi": "goluwala",
+      "max": 1800,
+      "min": 1500,
+      "modal": 1800,
+      "variety": "Deshi"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "mandi": "gondal",
+      "max": 5000,
+      "min": 1000,
+      "modal": 3000,
+      "vs": 0
+    },
+    {
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "gondal",
+      "max": 5000,
+      "min": 1000,
+      "modal": 3000,
+      "variety": "Green Chilly"
+    },
+    {
+      "arrivals": "med",
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "mandi": "hathras",
+      "max": 500,
+      "min": 500,
+      "modal": 500,
+      "vs": 0
+    },
+    {
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "hathras",
+      "max": 500,
+      "min": 500,
+      "modal": 500,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "mandi": "hathras",
+      "max": 8000,
+      "min": 8000,
+      "modal": 8000,
+      "vs": 0
+    },
+    {
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "hathras",
+      "max": 8000,
+      "min": 8000,
+      "modal": 8000,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "mandi": "indore",
+      "max": 13800,
+      "min": 1900,
+      "modal": 3500,
+      "vs": 0
+    },
+    {
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "indore",
+      "max": 13800,
+      "min": 1900,
+      "modal": 3500,
+      "variety": "Garlic"
+    },
+    {
+      "arrivals": "high",
+      "crop": "makka",
+      "date": "2026-12-26",
+      "mandi": "indore",
+      "max": 2726,
+      "min": 2726,
+      "modal": 2726,
+      "vs": 0
+    },
+    {
+      "crop": "makka",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "indore",
+      "max": 2726,
+      "min": 2726,
+      "modal": 2726,
+      "variety": "Local"
+    },
+    {
+      "arrivals": "med",
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "mandi": "indore",
+      "max": 1943,
+      "min": 409,
+      "modal": 1600,
+      "vs": 0
+    },
+    {
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "indore",
+      "max": 1943,
+      "min": 409,
+      "modal": 1600,
+      "variety": "Onion"
+    },
+    {
+      "arrivals": "med",
+      "crop": "bajra",
+      "date": "2026-12-26",
+      "mandi": "jaipur",
+      "max": 2600,
+      "min": 2428,
+      "modal": 2514,
+      "vs": 0
+    },
+    {
+      "crop": "bajra",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "jaipur",
+      "max": 2600,
+      "min": 2428,
+      "modal": 2514,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "gwar",
+      "date": "2026-12-26",
+      "mandi": "jaipur",
+      "max": 7445,
+      "min": 6200,
+      "modal": 6822,
+      "vs": 0
+    },
+    {
+      "crop": "gwar",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "jaipur",
+      "max": 7445,
+      "min": 6200,
+      "modal": 6822,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hara-matar",
+      "date": "2026-12-26",
+      "mandi": "jalore",
+      "max": 3500,
+      "min": 3000,
+      "modal": 3300,
+      "vs": 0
+    },
+    {
+      "crop": "hara-matar",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "jalore",
+      "max": 3500,
+      "min": 3000,
+      "modal": 3300,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "jalore",
+      "max": 1400,
+      "min": 1000,
+      "modal": 1200,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "jalore",
+      "max": 1400,
+      "min": 1000,
+      "modal": 1200,
+      "variety": "Tomato"
+    },
+    {
+      "arrivals": "med",
+      "crop": "rice",
+      "date": "2026-12-26",
+      "mandi": "kanpur",
+      "max": 6000,
+      "min": 6000,
+      "modal": 6000,
+      "vs": 0
+    },
+    {
+      "crop": "rice",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "kanpur",
+      "max": 6000,
+      "min": 6000,
+      "modal": 6000,
+      "variety": "Basmati Golden Sela New"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "kanpur",
+      "max": 2100,
+      "min": 2100,
+      "modal": 2100,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "kanpur",
+      "max": 2100,
+      "min": 2100,
+      "modal": 2100,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "lucknow",
+      "max": 1200,
+      "min": 1200,
+      "modal": 1200,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "lucknow",
+      "max": 1200,
+      "min": 1200,
+      "modal": 1200,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "mandi": "mathura",
+      "max": 800,
+      "min": 700,
+      "modal": 714,
+      "vs": 0
+    },
+    {
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "mathura",
+      "max": 800,
+      "min": 700,
+      "modal": 714,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "mandi": "mathura",
+      "max": 4000,
+      "min": 4000,
+      "modal": 4000,
+      "vs": 0
+    },
+    {
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "mathura",
+      "max": 4000,
+      "min": 4000,
+      "modal": 4000,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "arandi",
+      "date": "2026-12-26",
+      "mandi": "mehsana",
+      "max": 7710,
+      "min": 7605,
+      "modal": 7650,
+      "vs": 0
+    },
+    {
+      "crop": "arandi",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "mehsana",
+      "max": 7710,
+      "min": 7605,
+      "modal": 7650,
+      "variety": "Castor seed"
+    },
+    {
+      "arrivals": "med",
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "mandi": "mehsana",
+      "max": 3075,
+      "min": 2750,
+      "modal": 3000,
+      "vs": 0
+    },
+    {
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "mehsana",
+      "max": 3075,
+      "min": 2750,
+      "modal": 3000,
+      "variety": "Local"
+    },
+    {
+      "arrivals": "med",
+      "crop": "jeera",
+      "date": "2026-12-26",
+      "mandi": "patan",
+      "max": 23550,
+      "min": 18500,
+      "modal": 23200,
+      "vs": 0
+    },
+    {
+      "crop": "jeera",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "patan",
+      "max": 23550,
+      "min": 18500,
+      "modal": 23200,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "sarson",
+      "date": "2026-12-26",
+      "mandi": "patan",
+      "max": 8180,
+      "min": 7900,
+      "modal": 8070,
+      "vs": 0
+    },
+    {
+      "crop": "sarson",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "patan",
+      "max": 8180,
+      "min": 7900,
+      "modal": 8070,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "saunf",
+      "date": "2026-12-26",
+      "mandi": "patan",
+      "max": 12350,
+      "min": 10425,
+      "modal": 12350,
+      "vs": 0
+    },
+    {
+      "crop": "saunf",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "patan",
+      "max": 12350,
+      "min": 10425,
+      "modal": 12350,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "til",
+      "date": "2026-12-26",
+      "mandi": "patan",
+      "max": 13500,
+      "min": 13500,
+      "modal": 13500,
+      "vs": 0
+    },
+    {
+      "crop": "til",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "patan",
+      "max": 13500,
+      "min": 13500,
+      "modal": 13500,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "urad",
+      "date": "2026-12-26",
+      "mandi": "patan",
+      "max": 8880,
+      "min": 7750,
+      "modal": 8375,
+      "vs": 0
+    },
+    {
+      "crop": "urad",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "patan",
+      "max": 8880,
+      "min": 7750,
+      "modal": 8375,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "adrak",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 6065,
+      "min": 4805,
+      "modal": 5435,
+      "vs": 0
+    },
+    {
+      "crop": "adrak",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 6065,
+      "min": 4805,
+      "modal": 5435,
+      "variety": "Green Ginger"
+    },
+    {
+      "arrivals": "med",
+      "crop": "arandi",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 7530,
+      "min": 5100,
+      "modal": 7350,
+      "vs": 0
+    },
+    {
+      "crop": "arandi",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 7530,
+      "min": 5100,
+      "modal": 7350,
+      "variety": "Castor seed"
+    },
+    {
+      "arrivals": "med",
+      "crop": "bajra",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 2275,
+      "min": 2250,
+      "modal": 2260,
+      "vs": 0
+    },
+    {
+      "crop": "bajra",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 2275,
+      "min": 2250,
+      "modal": 2260,
+      "variety": "Deshi"
+    },
+    {
+      "arrivals": "med",
+      "crop": "chana",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 7350,
+      "min": 6000,
+      "modal": 7275,
+      "vs": 0
+    },
+    {
+      "crop": "chana",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 7350,
+      "min": 6000,
+      "modal": 7275,
+      "variety": "Desi (Whole)"
+    },
+    {
+      "crop": "chana",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 10800,
+      "min": 6250,
+      "modal": 9100,
+      "variety": "White (whole)"
+    },
+    {
+      "arrivals": "med",
+      "crop": "dhaniya",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 11250,
+      "min": 8875,
+      "modal": 10500,
+      "vs": 0
+    },
+    {
+      "crop": "dhaniya",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 11250,
+      "min": 8875,
+      "modal": 10500,
+      "variety": "Coriander Seed"
+    },
+    {
+      "arrivals": "med",
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 3245,
+      "min": 2775,
+      "modal": 3025,
+      "vs": 0
+    },
+    {
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 3245,
+      "min": 2775,
+      "modal": 3025,
+      "variety": "Lokwan"
+    },
+    {
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 3655,
+      "min": 2800,
+      "modal": 3125,
+      "variety": "Sharbati"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 2550,
+      "min": 1525,
+      "modal": 2035,
+      "vs": 0
+    },
+    {
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 2550,
+      "min": 1525,
+      "modal": 2035,
+      "variety": "Green Chilly"
+    },
+    {
+      "arrivals": "med",
+      "crop": "jeera",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 24265,
+      "min": 21875,
+      "modal": 23555,
+      "vs": 0
+    },
+    {
+      "crop": "jeera",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 24265,
+      "min": 21875,
+      "modal": 23555,
+      "variety": "Cummin Seed(Jeera)"
+    },
+    {
+      "arrivals": "high",
+      "crop": "kapas",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 10105,
+      "min": 9200,
+      "modal": 9625,
+      "vs": 0
+    },
+    {
+      "crop": "kapas",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 10105,
+      "min": 9200,
+      "modal": 9625,
+      "variety": "Narma BT Cotton"
+    },
+    {
+      "arrivals": "med",
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 10250,
+      "min": 5225,
+      "modal": 7500,
+      "vs": 0
+    },
+    {
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 10250,
+      "min": 5225,
+      "modal": 7500,
+      "variety": "Garlic"
+    },
+    {
+      "arrivals": "med",
+      "crop": "mirch",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 27500,
+      "min": 16250,
+      "modal": 22500,
+      "vs": 0
+    },
+    {
+      "crop": "mirch",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 27500,
+      "min": 16250,
+      "modal": 22500,
+      "variety": "Dry Chillies"
+    },
+    {
+      "arrivals": "med",
+      "crop": "moong",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 9225,
+      "min": 6625,
+      "modal": 8525,
+      "vs": 0
+    },
+    {
+      "crop": "moong",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 9225,
+      "min": 6625,
+      "modal": 8525,
+      "variety": "Green (Whole)"
+    },
+    {
+      "arrivals": "med",
+      "crop": "moongphali",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 7845,
+      "min": 6075,
+      "modal": 7600,
+      "vs": 0
+    },
+    {
+      "crop": "moongphali",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 7845,
+      "min": 6075,
+      "modal": 7600,
+      "variety": "G20"
+    },
+    {
+      "arrivals": "med",
+      "crop": "soyabean",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 7370,
+      "min": 6900,
+      "modal": 7250,
+      "vs": 0
+    },
+    {
+      "crop": "soyabean",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 7370,
+      "min": 6900,
+      "modal": 7250,
+      "variety": "Soyabeen"
+    },
+    {
+      "arrivals": "med",
+      "crop": "til",
+      "date": "2026-12-26",
+      "mandi": "rajkot",
+      "max": 15500,
+      "min": 12200,
+      "modal": 14200,
+      "vs": 0
+    },
+    {
+      "crop": "til",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "rajkot",
+      "max": 15500,
+      "min": 12200,
+      "modal": 14200,
+      "variety": "White"
+    },
+    {
+      "arrivals": "med",
+      "crop": "alsi",
+      "date": "2026-12-26",
+      "mandi": "ramganj",
+      "max": 8700,
+      "min": 8700,
+      "modal": 8700,
+      "vs": 0
+    },
+    {
+      "crop": "alsi",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "ramganj",
+      "max": 8700,
+      "min": 8700,
+      "modal": 8700,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "chana",
+      "date": "2026-12-26",
+      "mandi": "ramganj",
+      "max": 6851,
+      "min": 6101,
+      "modal": 6650,
+      "vs": 0
+    },
+    {
+      "crop": "chana",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "ramganj",
+      "max": 6851,
+      "min": 6101,
+      "modal": 6650,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "mandi": "ramganj",
+      "max": 3000,
+      "min": 2674,
+      "modal": 2830,
+      "vs": 0
+    },
+    {
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "ramganj",
+      "max": 3000,
+      "min": 2674,
+      "modal": 2830,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "jowar",
+      "date": "2026-12-26",
+      "mandi": "ramganj",
+      "max": 8001,
+      "min": 7900,
+      "modal": 8000,
+      "vs": 0
+    },
+    {
+      "crop": "jowar",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "ramganj",
+      "max": 8001,
+      "min": 7900,
+      "modal": 8000,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "sarson",
+      "date": "2026-12-26",
+      "mandi": "ramganj",
+      "max": 8151,
+      "min": 6200,
+      "modal": 7700,
+      "vs": 0
+    },
+    {
+      "crop": "sarson",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "ramganj",
+      "max": 8151,
+      "min": 6200,
+      "modal": 7700,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "soyabean",
+      "date": "2026-12-26",
+      "mandi": "ramganj",
+      "max": 7601,
+      "min": 6200,
+      "modal": 7351,
+      "vs": 0
+    },
+    {
+      "crop": "soyabean",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "ramganj",
+      "max": 7601,
+      "min": 6200,
+      "modal": 7351,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "rohtak",
+      "max": 2000,
+      "min": 1000,
+      "modal": 1500,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "rohtak",
+      "max": 2000,
+      "min": 1000,
+      "modal": 1500,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "dhan",
+      "date": "2026-12-26",
+      "mandi": "saharanpur",
+      "max": 3400,
+      "min": 3400,
+      "modal": 3400,
+      "vs": 0
+    },
+    {
+      "crop": "dhan",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "saharanpur",
+      "max": 3400,
+      "min": 3400,
+      "modal": 3400,
+      "variety": "Basmati"
+    },
+    {
+      "arrivals": "med",
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 900,
+      "min": 400,
+      "modal": 850,
+      "vs": 0
+    },
+    {
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 900,
+      "min": 400,
+      "modal": 850,
+      "variety": "Potato"
+    },
+    {
+      "arrivals": "med",
+      "crop": "amrood",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 5000,
+      "min": 2500,
+      "modal": 4000,
+      "vs": 0
+    },
+    {
+      "crop": "amrood",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 5000,
+      "min": 2500,
+      "modal": 4000,
+      "variety": "Guava"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hara-matar",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 3000,
+      "min": 2200,
+      "modal": 2500,
+      "vs": 0
+    },
+    {
+      "crop": "hara-matar",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 3000,
+      "min": 2200,
+      "modal": 2500,
+      "variety": "Peas Wet"
+    },
+    {
+      "arrivals": "med",
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 3500,
+      "min": 2500,
+      "modal": 3000,
+      "vs": 0
+    },
+    {
+      "crop": "hari-mirch",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 3500,
+      "min": 2500,
+      "modal": 3000,
+      "variety": "Green Chilly"
+    },
+    {
+      "arrivals": "med",
+      "crop": "kela",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 4100,
+      "min": 2800,
+      "modal": 3500,
+      "vs": 0
+    },
+    {
+      "crop": "kela",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 4100,
+      "min": 2800,
+      "modal": 3500,
+      "variety": "Medium"
+    },
+    {
+      "arrivals": "med",
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 16000,
+      "min": 8000,
+      "modal": 11000,
+      "vs": 0
+    },
+    {
+      "crop": "lahsun",
+      "date": "2026-12-26",
+      "grade": "Local",
+      "mandi": "shahabad",
+      "max": 16000,
+      "min": 8000,
+      "modal": 11000,
+      "variety": "Garlic"
+    },
+    {
+      "arrivals": "med",
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 3000,
+      "min": 1800,
+      "modal": 2500,
+      "vs": 0
+    },
+    {
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 3000,
+      "min": 1800,
+      "modal": 2500,
+      "variety": "Onion"
+    },
+    {
+      "arrivals": "med",
+      "crop": "seb",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 10000,
+      "min": 5000,
+      "modal": 7500,
+      "vs": 0
+    },
+    {
+      "crop": "seb",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 10000,
+      "min": 5000,
+      "modal": 7500,
+      "variety": "Apple"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "shahabad",
+      "max": 1800,
+      "min": 1000,
+      "modal": 1500,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "shahabad",
+      "max": 1800,
+      "min": 1000,
+      "modal": 1500,
+      "variety": "Tomato"
+    },
+    {
+      "arrivals": "med",
+      "crop": "amrood",
+      "date": "2026-12-26",
+      "mandi": "sirsa",
+      "max": 6000,
+      "min": 2000,
+      "modal": 2500,
+      "vs": 0
+    },
+    {
+      "crop": "amrood",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "sirsa",
+      "max": 6000,
+      "min": 2000,
+      "modal": 2500,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "kela",
+      "date": "2026-12-26",
+      "mandi": "sirsa",
+      "max": 2000,
+      "min": 2000,
+      "modal": 2000,
+      "vs": 0
+    },
+    {
+      "crop": "kela",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "sirsa",
+      "max": 2000,
+      "min": 2000,
+      "modal": 2000,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "seb",
+      "date": "2026-12-26",
+      "mandi": "sirsa",
+      "max": 15000,
+      "min": 5000,
+      "modal": 11000,
+      "vs": 0
+    },
+    {
+      "crop": "seb",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "sirsa",
+      "max": 15000,
+      "min": 5000,
+      "modal": 11000,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "sirsa",
+      "max": 2000,
+      "min": 1300,
+      "modal": 1600,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "sirsa",
+      "max": 2000,
+      "min": 1300,
+      "modal": 1600,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "mandi": "tarori",
+      "max": 1200,
+      "min": 1000,
+      "modal": 1200,
+      "vs": 0
+    },
+    {
+      "crop": "aalu",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "tarori",
+      "max": 1200,
+      "min": 1000,
+      "modal": 1200,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "kela",
+      "date": "2026-12-26",
+      "mandi": "tarori",
+      "max": 2500,
+      "min": 2000,
+      "modal": 2200,
+      "vs": 0
+    },
+    {
+      "crop": "kela",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "tarori",
+      "max": 2500,
+      "min": 2000,
+      "modal": 2200,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "med",
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "mandi": "tarori",
+      "max": 2000,
+      "min": 1000,
+      "modal": 1500,
+      "vs": 0
+    },
+    {
+      "crop": "tamatar",
+      "date": "2026-12-26",
+      "grade": "Medium",
+      "mandi": "tarori",
+      "max": 2000,
+      "min": 1000,
+      "modal": 1500,
+      "variety": "Other"
+    },
+    {
+      "arrivals": "low",
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "mandi": "ujjain",
+      "max": 2505,
+      "min": 2500,
+      "modal": 2505,
+      "vs": 0
+    },
+    {
+      "crop": "gehun",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "ujjain",
+      "max": 2505,
+      "min": 2500,
+      "modal": 2505,
+      "variety": "Wheat"
+    },
+    {
+      "arrivals": "med",
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "mandi": "ujjain",
+      "max": 1490,
+      "min": 551,
+      "modal": 1490,
+      "vs": 0
+    },
+    {
+      "crop": "pyaz",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "ujjain",
+      "max": 1490,
+      "min": 551,
+      "modal": 1490,
+      "variety": "Onion"
+    },
+    {
+      "arrivals": "high",
+      "crop": "jeera",
+      "date": "2026-12-26",
+      "mandi": "unjha",
+      "max": 25250,
+      "min": 20300,
+      "modal": 24350,
+      "vs": 0
+    },
+    {
+      "crop": "jeera",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "unjha",
+      "max": 25250,
+      "min": 20300,
+      "modal": 24350,
+      "variety": "Cummin Seed(Jeera)"
+    },
+    {
+      "arrivals": "med",
+      "crop": "saunf",
+      "date": "2026-12-26",
+      "mandi": "unjha",
+      "max": 32000,
+      "min": 11500,
+      "modal": 15500,
+      "vs": 0
+    },
+    {
+      "crop": "saunf",
+      "date": "2026-12-26",
+      "grade": "FAQ",
+      "mandi": "unjha",
+      "max": 32000,
+      "min": 11500,
+      "modal": 15500,
+      "variety": "Soanf"
+    }
   ]
 };
 
@@ -38433,7 +34113,7 @@ MB.varietyPrices = [
   {
     "crop": "arandi",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "amreli",
     "max": 7575,
@@ -38455,7 +34135,7 @@ MB.varietyPrices = [
   {
     "crop": "bajra",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "amreli",
     "max": 3075,
@@ -38488,7 +34168,7 @@ MB.varietyPrices = [
   {
     "crop": "gehun",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "amreli",
     "max": 3150,
@@ -38520,30 +34200,30 @@ MB.varietyPrices = [
   },
   {
     "crop": "jowar",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "amreli",
-    "max": 6625,
-    "min": 3150,
-    "modal": 6500,
+    "max": 6000,
+    "min": 5850,
+    "modal": 6000,
     "variety": "Other"
   },
   {
     "crop": "kapas",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "amreli",
-    "max": 9975,
-    "min": 6225,
-    "modal": 9775,
+    "max": 9950,
+    "min": 6250,
+    "modal": 9750,
     "variety": "Other"
   },
   {
     "crop": "makka",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "amreli",
     "max": 3100,
@@ -38553,13 +34233,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "methi",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "amreli",
-    "max": 6705,
-    "min": 5350,
-    "modal": 6700,
+    "max": 7250,
+    "min": 5000,
+    "modal": 6625,
     "variety": "Methiseeds"
   },
   {
@@ -38597,19 +34277,19 @@ MB.varietyPrices = [
   },
   {
     "crop": "moongphali",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "amreli",
-    "max": 9500,
-    "min": 7450,
-    "modal": 9300,
+    "max": 9575,
+    "min": 7000,
+    "modal": 9200,
     "variety": "Groundnut(Split)"
   },
   {
     "crop": "moongphali",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "amreli",
     "max": 8000,
@@ -38641,13 +34321,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "soyabean",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "amreli",
-    "max": 7275,
-    "min": 4000,
-    "modal": 7250,
+    "max": 7300,
+    "min": 6275,
+    "modal": 7150,
     "variety": "Soyabeen"
   },
   {
@@ -38674,19 +34354,19 @@ MB.varietyPrices = [
   },
   {
     "crop": "til",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "amreli",
-    "max": 19175,
-    "min": 11900,
-    "modal": 16775,
+    "max": 16025,
+    "min": 10750,
+    "modal": 15000,
     "variety": "White"
   },
   {
     "crop": "urad",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "amreli",
     "max": 8925,
@@ -38697,7 +34377,7 @@ MB.varietyPrices = [
   {
     "crop": "bajra",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Grade Range-1",
     "mandi": "anupgarh",
     "max": 2690,
@@ -38763,7 +34443,7 @@ MB.varietyPrices = [
   {
     "crop": "gwar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Grade Range-1",
     "mandi": "anupgarh",
     "max": 7525,
@@ -38774,7 +34454,7 @@ MB.varietyPrices = [
   {
     "crop": "kapas",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Grade Range-1",
     "mandi": "anupgarh",
     "max": 8951,
@@ -38785,7 +34465,7 @@ MB.varietyPrices = [
   {
     "crop": "kapas",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Grade Range-1",
     "mandi": "anupgarh",
     "max": 9600,
@@ -38796,7 +34476,7 @@ MB.varietyPrices = [
   {
     "crop": "moong",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Grade Range-1",
     "mandi": "anupgarh",
     "max": 8111,
@@ -38807,7 +34487,7 @@ MB.varietyPrices = [
   {
     "crop": "sarson",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Grade Range-1",
     "mandi": "anupgarh",
     "max": 8118,
@@ -38829,7 +34509,7 @@ MB.varietyPrices = [
   {
     "crop": "aalu",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 700,
@@ -38862,7 +34542,7 @@ MB.varietyPrices = [
   {
     "crop": "chana",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 6999,
@@ -38884,7 +34564,7 @@ MB.varietyPrices = [
   {
     "crop": "dhaniya",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 11501,
@@ -38928,7 +34608,7 @@ MB.varietyPrices = [
   {
     "crop": "jowar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 3100,
@@ -38939,7 +34619,7 @@ MB.varietyPrices = [
   {
     "crop": "lahsun",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 16110,
@@ -38950,7 +34630,7 @@ MB.varietyPrices = [
   {
     "crop": "makka",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 2670,
@@ -38983,7 +34663,7 @@ MB.varietyPrices = [
   {
     "crop": "pyaz",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 1200,
@@ -38994,7 +34674,7 @@ MB.varietyPrices = [
   {
     "crop": "sarson",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 8425,
@@ -39005,7 +34685,7 @@ MB.varietyPrices = [
   {
     "crop": "soyabean",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 7381,
@@ -39016,7 +34696,7 @@ MB.varietyPrices = [
   {
     "crop": "tamatar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 600,
@@ -39027,7 +34707,7 @@ MB.varietyPrices = [
   {
     "crop": "til",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 12700,
@@ -39038,7 +34718,7 @@ MB.varietyPrices = [
   {
     "crop": "urad",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "baran",
     "max": 7700,
@@ -39368,7 +35048,7 @@ MB.varietyPrices = [
   {
     "crop": "hari-mirch",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "bareilly",
     "max": 2000,
@@ -39445,7 +35125,7 @@ MB.varietyPrices = [
   {
     "crop": "moongphali",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "bareilly",
     "max": 8977,
@@ -39917,24 +35597,24 @@ MB.varietyPrices = [
   },
   {
     "crop": "gehun",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "deesa",
-    "max": 2850,
-    "min": 2600,
-    "modal": 2800,
+    "max": 3080,
+    "min": 2885,
+    "modal": 3000,
     "variety": "Other"
   },
   {
     "crop": "gwar",
-    "date": "2026-12-22",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "deesa",
-    "max": 7755,
-    "min": 7375,
-    "modal": 7650,
+    "max": 7505,
+    "min": 6950,
+    "modal": 7425,
     "variety": "Other"
   },
   {
@@ -39983,13 +35663,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "sarson",
-    "date": "2026-12-21",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "deesa",
-    "max": 7875,
-    "min": 7625,
-    "modal": 7825,
+    "max": 8055,
+    "min": 8000,
+    "modal": 8050,
     "variety": "Other"
   },
   {
@@ -40006,7 +35686,7 @@ MB.varietyPrices = [
   {
     "crop": "sua",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "deesa",
     "max": 9760,
@@ -40127,7 +35807,7 @@ MB.varietyPrices = [
   {
     "crop": "aalu",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "ganaur",
     "max": 1500,
@@ -40138,7 +35818,7 @@ MB.varietyPrices = [
   {
     "crop": "adrak",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Medium",
     "mandi": "ganaur",
     "max": 8000,
@@ -40181,7 +35861,7 @@ MB.varietyPrices = [
   },
   {
     "crop": "hara-dhaniya",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Medium",
     "mandi": "ganaur",
@@ -40192,7 +35872,7 @@ MB.varietyPrices = [
   },
   {
     "crop": "hara-matar",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Medium",
     "mandi": "ganaur",
@@ -40204,7 +35884,7 @@ MB.varietyPrices = [
   {
     "crop": "hari-methi",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Medium",
     "mandi": "ganaur",
     "max": 2000,
@@ -40214,19 +35894,19 @@ MB.varietyPrices = [
   },
   {
     "crop": "hari-mirch",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Medium",
     "mandi": "ganaur",
-    "max": 5000,
+    "max": 4000,
     "min": 3000,
-    "modal": 4000,
+    "modal": 3500,
     "variety": "Green Chilly"
   },
   {
     "crop": "kela",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Medium",
     "mandi": "ganaur",
     "max": 4000,
@@ -40247,7 +35927,7 @@ MB.varietyPrices = [
   },
   {
     "crop": "pyaz",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "ganaur",
@@ -40269,7 +35949,7 @@ MB.varietyPrices = [
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "ganaur",
@@ -40423,13 +36103,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Non-FAQ",
     "mandi": "goluwala",
-    "max": 1700,
-    "min": 1400,
-    "modal": 1700,
+    "max": 1800,
+    "min": 1500,
+    "modal": 1800,
     "variety": "Deshi"
   },
   {
@@ -40457,7 +36137,7 @@ MB.varietyPrices = [
   {
     "crop": "amrood",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "gondal",
     "max": 6000,
@@ -40468,7 +36148,7 @@ MB.varietyPrices = [
   {
     "crop": "anar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "gondal",
     "max": 12500,
@@ -40556,7 +36236,7 @@ MB.varietyPrices = [
   {
     "crop": "gwar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "gondal",
     "max": 8000,
@@ -40566,13 +36246,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "hari-mirch",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "gondal",
-    "max": 4000,
+    "max": 5000,
     "min": 1000,
-    "modal": 2500,
+    "modal": 3000,
     "variety": "Green Chilly"
   },
   {
@@ -40622,7 +36302,7 @@ MB.varietyPrices = [
   {
     "crop": "kela",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "gondal",
     "max": 2500,
@@ -40699,7 +36379,7 @@ MB.varietyPrices = [
   {
     "crop": "seb",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "gondal",
     "max": 17800,
@@ -40721,7 +36401,7 @@ MB.varietyPrices = [
   {
     "crop": "tamatar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "gondal",
     "max": 2000,
@@ -41996,8 +37676,8 @@ MB.varietyPrices = [
   },
   {
     "crop": "aalu",
-    "date": "2026-12-22",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "hathras",
     "max": 500,
@@ -42315,13 +37995,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "lahsun",
-    "date": "2026-09-28",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "hathras",
-    "max": 21329,
-    "min": 21329,
-    "modal": 21329,
+    "max": 8000,
+    "min": 8000,
+    "modal": 8000,
     "variety": "Other"
   },
   {
@@ -42404,7 +38084,7 @@ MB.varietyPrices = [
   {
     "crop": "kapas",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "hisar",
     "max": 9430,
@@ -42415,7 +38095,7 @@ MB.varietyPrices = [
   {
     "crop": "moong",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "hisar",
     "max": 8780,
@@ -42558,7 +38238,7 @@ MB.varietyPrices = [
   {
     "crop": "chana",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 10170,
@@ -42591,7 +38271,7 @@ MB.varietyPrices = [
   {
     "crop": "chana",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 8354,
@@ -42646,7 +38326,7 @@ MB.varietyPrices = [
   {
     "crop": "gehun",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 3460,
@@ -42679,7 +38359,7 @@ MB.varietyPrices = [
   {
     "crop": "hara-matar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 3285,
@@ -42766,19 +38446,19 @@ MB.varietyPrices = [
   },
   {
     "crop": "lahsun",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "indore",
-    "max": 16000,
-    "min": 3200,
-    "modal": 7000,
+    "max": 13800,
+    "min": 1900,
+    "modal": 3500,
     "variety": "Garlic"
   },
   {
     "crop": "lahsun",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Non-FAQ",
     "mandi": "indore",
     "max": 12500,
@@ -42800,7 +38480,7 @@ MB.varietyPrices = [
   {
     "crop": "lahsun",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Non-FAQ",
     "mandi": "indore",
     "max": 11000,
@@ -42810,13 +38490,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "makka",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "indore",
-    "max": 2720,
-    "min": 2612,
-    "modal": 2720,
+    "max": 2726,
+    "min": 2726,
+    "modal": 2726,
     "variety": "Local"
   },
   {
@@ -42888,7 +38568,7 @@ MB.varietyPrices = [
   {
     "crop": "mirch",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 22100,
@@ -42953,19 +38633,19 @@ MB.varietyPrices = [
   },
   {
     "crop": "pyaz",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "indore",
-    "max": 1596,
-    "min": 575,
-    "modal": 1596,
+    "max": 1943,
+    "min": 409,
+    "modal": 1600,
     "variety": "Onion"
   },
   {
     "crop": "pyaz",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Non-FAQ",
     "mandi": "indore",
     "max": 1701,
@@ -42976,7 +38656,7 @@ MB.varietyPrices = [
   {
     "crop": "pyaz",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 1652,
@@ -42987,7 +38667,7 @@ MB.varietyPrices = [
   {
     "crop": "pyaz",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 1679,
@@ -43042,7 +38722,7 @@ MB.varietyPrices = [
   {
     "crop": "soyabean",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 7490,
@@ -43064,7 +38744,7 @@ MB.varietyPrices = [
   {
     "crop": "soyabean",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 7200,
@@ -43097,7 +38777,7 @@ MB.varietyPrices = [
   {
     "crop": "urad",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "indore",
     "max": 10150,
@@ -43108,7 +38788,7 @@ MB.varietyPrices = [
   {
     "crop": "aalu",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "jaipur",
     "max": 1600,
@@ -43118,13 +38798,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "bajra",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Local",
     "mandi": "jaipur",
-    "max": 2611,
-    "min": 2480,
-    "modal": 2545,
+    "max": 2600,
+    "min": 2428,
+    "modal": 2514,
     "variety": "Other"
   },
   {
@@ -43141,7 +38821,7 @@ MB.varietyPrices = [
   {
     "crop": "gehun",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "jaipur",
     "max": 2750,
@@ -43151,13 +38831,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "gwar",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Local",
     "mandi": "jaipur",
-    "max": 7446,
-    "min": 7400,
-    "modal": 7423,
+    "max": 7445,
+    "min": 6200,
+    "modal": 6822,
     "variety": "Other"
   },
   {
@@ -43185,7 +38865,7 @@ MB.varietyPrices = [
   {
     "crop": "pyaz",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "jaipur",
     "max": 3400,
@@ -43240,7 +38920,7 @@ MB.varietyPrices = [
   {
     "crop": "adrak",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "jalore",
     "max": 5500,
@@ -43273,7 +38953,7 @@ MB.varietyPrices = [
   {
     "crop": "hara-dhaniya",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "jalore",
     "max": 2500,
@@ -43283,8 +38963,8 @@ MB.varietyPrices = [
   },
   {
     "crop": "hara-matar",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "jalore",
     "max": 3500,
@@ -43295,7 +38975,7 @@ MB.varietyPrices = [
   {
     "crop": "hari-methi",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "jalore",
     "max": 1800,
@@ -43306,7 +38986,7 @@ MB.varietyPrices = [
   {
     "crop": "hari-mirch",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "jalore",
     "max": 3200,
@@ -43360,13 +39040,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Local",
     "mandi": "jalore",
-    "max": 1200,
+    "max": 1400,
     "min": 1000,
-    "modal": 1100,
+    "modal": 1200,
     "variety": "Tomato"
   },
   {
@@ -43855,13 +39535,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "rice",
-    "date": "2026-10-17",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "kanpur",
-    "max": 4550,
-    "min": 4208,
-    "modal": 4402,
+    "max": 6000,
+    "min": 6000,
+    "modal": 6000,
     "variety": "Basmati Golden Sela New"
   },
   {
@@ -43932,8 +39612,8 @@ MB.varietyPrices = [
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "kanpur",
     "max": 2100,
@@ -44307,7 +39987,7 @@ MB.varietyPrices = [
   {
     "crop": "adrak",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "lucknow",
     "max": 4000,
@@ -44845,13 +40525,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "tamatar",
-    "date": "2026-10-17",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "lucknow",
-    "max": 3000,
-    "min": 2000,
-    "modal": 2048,
+    "max": 1200,
+    "min": 1200,
+    "modal": 1200,
     "variety": "Other"
   },
   {
@@ -44912,7 +40592,7 @@ MB.varietyPrices = [
   {
     "crop": "moongphali",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Local",
     "mandi": "lunkaransar",
     "max": 9505,
@@ -46352,19 +42032,19 @@ MB.varietyPrices = [
   },
   {
     "crop": "aalu",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "mathura",
-    "max": 700,
+    "max": 800,
     "min": 700,
-    "modal": 700,
+    "modal": 714,
     "variety": "Other"
   },
   {
     "crop": "adrak",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "mathura",
     "max": 7000,
@@ -46715,13 +42395,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "hari-mirch",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "mathura",
-    "max": 2100,
-    "min": 2100,
-    "modal": 2100,
+    "max": 4000,
+    "min": 4000,
+    "modal": 4000,
     "variety": "Other"
   },
   {
@@ -47155,13 +42835,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "arandi",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Local",
     "mandi": "mehsana",
-    "max": 7750,
-    "min": 7725,
-    "modal": 7740,
+    "max": 7710,
+    "min": 7605,
+    "modal": 7650,
     "variety": "Castor seed"
   },
   {
@@ -47177,7 +42857,7 @@ MB.varietyPrices = [
   },
   {
     "crop": "gehun",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Local",
     "mandi": "mehsana",
@@ -48685,7 +44365,7 @@ MB.varietyPrices = [
   {
     "crop": "bajra",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "patan",
     "max": 2925,
@@ -48717,13 +44397,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "jeera",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "patan",
-    "max": 23500,
-    "min": 20000,
-    "modal": 23250,
+    "max": 23550,
+    "min": 18500,
+    "modal": 23200,
     "variety": "Other"
   },
   {
@@ -48740,7 +44420,7 @@ MB.varietyPrices = [
   {
     "crop": "kapas",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "patan",
     "max": 9960,
@@ -48762,7 +44442,7 @@ MB.varietyPrices = [
   {
     "crop": "moong",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "patan",
     "max": 5555,
@@ -48783,30 +44463,30 @@ MB.varietyPrices = [
   },
   {
     "crop": "sarson",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "patan",
-    "max": 8215,
-    "min": 7740,
-    "modal": 7950,
+    "max": 8180,
+    "min": 7900,
+    "modal": 8070,
     "variety": "Other"
   },
   {
     "crop": "saunf",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "patan",
-    "max": 12250,
-    "min": 9500,
-    "modal": 12250,
+    "max": 12350,
+    "min": 10425,
+    "modal": 12350,
     "variety": "Other"
   },
   {
     "crop": "sua",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "patan",
     "max": 8755,
@@ -48816,24 +44496,24 @@ MB.varietyPrices = [
   },
   {
     "crop": "til",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "patan",
-    "max": 13560,
-    "min": 13560,
-    "modal": 13560,
+    "max": 13500,
+    "min": 13500,
+    "modal": 13500,
     "variety": "Other"
   },
   {
     "crop": "urad",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "patan",
-    "max": 8945,
-    "min": 7350,
-    "modal": 8200,
+    "max": 8880,
+    "min": 7750,
+    "modal": 8375,
     "variety": "Other"
   },
   {
@@ -48849,30 +44529,30 @@ MB.varietyPrices = [
   },
   {
     "crop": "adrak",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 6115,
-    "min": 5020,
-    "modal": 5565,
+    "max": 6065,
+    "min": 4805,
+    "modal": 5435,
     "variety": "Green Ginger"
   },
   {
     "crop": "arandi",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 7640,
-    "min": 5800,
-    "modal": 7000,
+    "max": 7530,
+    "min": 5100,
+    "modal": 7350,
     "variety": "Castor seed"
   },
   {
     "crop": "arhar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "rajkot",
     "max": 10350,
@@ -48882,41 +44562,41 @@ MB.varietyPrices = [
   },
   {
     "crop": "bajra",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 2660,
-    "min": 2000,
-    "modal": 2380,
+    "max": 2275,
+    "min": 2250,
+    "modal": 2260,
     "variety": "Deshi"
   },
   {
     "crop": "chana",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 7375,
+    "max": 7350,
     "min": 6000,
-    "modal": 7225,
+    "modal": 7275,
     "variety": "Desi (Whole)"
   },
   {
     "crop": "chana",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 10255,
-    "min": 6500,
-    "modal": 8750,
+    "max": 10800,
+    "min": 6250,
+    "modal": 9100,
     "variety": "White (whole)"
   },
   {
     "crop": "dhaniya",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "rajkot",
     "max": 12650,
@@ -48926,35 +44606,35 @@ MB.varietyPrices = [
   },
   {
     "crop": "dhaniya",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 11200,
-    "min": 10100,
-    "modal": 10750,
+    "max": 11250,
+    "min": 8875,
+    "modal": 10500,
     "variety": "Coriander Seed"
   },
   {
     "crop": "gehun",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 3320,
-    "min": 2735,
-    "modal": 3035,
+    "max": 3245,
+    "min": 2775,
+    "modal": 3025,
     "variety": "Lokwan"
   },
   {
     "crop": "gehun",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 3635,
-    "min": 2780,
-    "modal": 3095,
+    "max": 3655,
+    "min": 2800,
+    "modal": 3125,
     "variety": "Sharbati"
   },
   {
@@ -48971,7 +44651,7 @@ MB.varietyPrices = [
   {
     "crop": "hara-dhaniya",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "rajkot",
     "max": 2030,
@@ -48981,24 +44661,24 @@ MB.varietyPrices = [
   },
   {
     "crop": "hari-mirch",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 2070,
-    "min": 835,
-    "modal": 1450,
+    "max": 2550,
+    "min": 1525,
+    "modal": 2035,
     "variety": "Green Chilly"
   },
   {
     "crop": "jeera",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 24290,
+    "max": 24265,
     "min": 21875,
-    "modal": 23550,
+    "modal": 23555,
     "variety": "Cummin Seed(Jeera)"
   },
   {
@@ -49015,7 +44695,7 @@ MB.varietyPrices = [
   {
     "crop": "jowar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "rajkot",
     "max": 3000,
@@ -49025,30 +44705,30 @@ MB.varietyPrices = [
   },
   {
     "crop": "kapas",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 10000,
-    "min": 9025,
-    "modal": 9575,
+    "max": 10105,
+    "min": 9200,
+    "modal": 9625,
     "variety": "Narma BT Cotton"
   },
   {
     "crop": "lahsun",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 13000,
-    "min": 4000,
-    "modal": 7000,
+    "max": 10250,
+    "min": 5225,
+    "modal": 7500,
     "variety": "Garlic"
   },
   {
     "crop": "methi",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "rajkot",
     "max": 8375,
@@ -49058,24 +44738,24 @@ MB.varietyPrices = [
   },
   {
     "crop": "mirch",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 25000,
-    "min": 16000,
-    "modal": 22750,
+    "max": 27500,
+    "min": 16250,
+    "modal": 22500,
     "variety": "Dry Chillies"
   },
   {
     "crop": "moong",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 9250,
-    "min": 6805,
-    "modal": 8500,
+    "max": 9225,
+    "min": 6625,
+    "modal": 8525,
     "variety": "Green (Whole)"
   },
   {
@@ -49091,13 +44771,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "moongphali",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 7790,
-    "min": 6050,
-    "modal": 7675,
+    "max": 7845,
+    "min": 6075,
+    "modal": 7600,
     "variety": "G20"
   },
   {
@@ -49135,13 +44815,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "soyabean",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 7320,
-    "min": 6750,
-    "modal": 7210,
+    "max": 7370,
+    "min": 6900,
+    "modal": 7250,
     "variety": "Soyabeen"
   },
   {
@@ -49157,13 +44837,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "til",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "rajkot",
-    "max": 14875,
-    "min": 11675,
-    "modal": 13450,
+    "max": 15500,
+    "min": 12200,
+    "modal": 14200,
     "variety": "White"
   },
   {
@@ -49179,24 +44859,24 @@ MB.varietyPrices = [
   },
   {
     "crop": "alsi",
-    "date": "2026-12-18",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "ramganj",
-    "max": 9100,
-    "min": 8800,
-    "modal": 9100,
+    "max": 8700,
+    "min": 8700,
+    "modal": 8700,
     "variety": "Other"
   },
   {
     "crop": "chana",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "ramganj",
-    "max": 6885,
-    "min": 6350,
-    "modal": 6701,
+    "max": 6851,
+    "min": 6101,
+    "modal": 6650,
     "variety": "Other"
   },
   {
@@ -49223,13 +44903,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "gehun",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "ramganj",
-    "max": 2925,
-    "min": 2550,
-    "modal": 2785,
+    "max": 3000,
+    "min": 2674,
+    "modal": 2830,
     "variety": "Other"
   },
   {
@@ -49245,13 +44925,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "jowar",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "ramganj",
-    "max": 7960,
-    "min": 7799,
-    "modal": 7811,
+    "max": 8001,
+    "min": 7900,
+    "modal": 8000,
     "variety": "Other"
   },
   {
@@ -49311,24 +44991,24 @@ MB.varietyPrices = [
   },
   {
     "crop": "sarson",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "ramganj",
-    "max": 8451,
-    "min": 7201,
-    "modal": 7902,
+    "max": 8151,
+    "min": 6200,
+    "modal": 7700,
     "variety": "Other"
   },
   {
     "crop": "soyabean",
-    "date": "2026-12-22",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "ramganj",
-    "max": 7375,
-    "min": 6891,
-    "modal": 7281,
+    "max": 7601,
+    "min": 6200,
+    "modal": 7351,
     "variety": "Other"
   },
   {
@@ -49554,7 +45234,7 @@ MB.varietyPrices = [
   {
     "crop": "makka",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "ratlam",
     "max": 2700,
@@ -49916,11 +45596,11 @@ MB.varietyPrices = [
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "rohtak",
-    "max": 2500,
+    "max": 2000,
     "min": 1000,
     "modal": 1500,
     "variety": "Other"
@@ -49971,13 +45651,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "dhan",
-    "date": "2026-11-04",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "saharanpur",
-    "max": 3454,
-    "min": 3454,
-    "modal": 3454,
+    "max": 3400,
+    "min": 3400,
+    "modal": 3400,
     "variety": "Basmati"
   },
   {
@@ -50378,13 +46058,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "aalu",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
     "max": 900,
-    "min": 800,
-    "modal": 800,
+    "min": 400,
+    "modal": 850,
     "variety": "Potato"
   },
   {
@@ -50400,12 +46080,12 @@ MB.varietyPrices = [
   },
   {
     "crop": "amrood",
-    "date": "2026-12-22",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
     "max": 5000,
-    "min": 2895,
+    "min": 2500,
     "modal": 4000,
     "variety": "Guava"
   },
@@ -50455,12 +46135,12 @@ MB.varietyPrices = [
   },
   {
     "crop": "hara-matar",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
     "max": 3000,
-    "min": 2000,
+    "min": 2200,
     "modal": 2500,
     "variety": "Peas Wet"
   },
@@ -50477,8 +46157,8 @@ MB.varietyPrices = [
   },
   {
     "crop": "hari-mirch",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
     "max": 3500,
@@ -50499,13 +46179,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "kela",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
-    "max": 3500,
+    "max": 4100,
     "min": 2800,
-    "modal": 3300,
+    "modal": 3500,
     "variety": "Medium"
   },
   {
@@ -50521,46 +46201,46 @@ MB.varietyPrices = [
   },
   {
     "crop": "lahsun",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Local",
     "mandi": "shahabad",
-    "max": 18100,
-    "min": 14000,
-    "modal": 16000,
+    "max": 16000,
+    "min": 8000,
+    "modal": 11000,
     "variety": "Garlic"
   },
   {
     "crop": "pyaz",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
     "max": 3000,
     "min": 1800,
-    "modal": 2000,
+    "modal": 2500,
     "variety": "Onion"
   },
   {
     "crop": "seb",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
     "max": 10000,
-    "min": 6000,
-    "modal": 7000,
+    "min": 5000,
+    "modal": 7500,
     "variety": "Apple"
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "shahabad",
     "max": 1800,
-    "min": 1200,
-    "modal": 1300,
+    "min": 1000,
+    "modal": 1500,
     "variety": "Tomato"
   },
   {
@@ -50587,12 +46267,12 @@ MB.varietyPrices = [
   },
   {
     "crop": "amrood",
-    "date": "2026-12-22",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "sirsa",
-    "max": 2500,
-    "min": 2300,
+    "max": 6000,
+    "min": 2000,
     "modal": 2500,
     "variety": "Other"
   },
@@ -50653,8 +46333,8 @@ MB.varietyPrices = [
   },
   {
     "crop": "kela",
-    "date": "2026-12-22",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "sirsa",
     "max": 2000,
@@ -50686,23 +46366,23 @@ MB.varietyPrices = [
   },
   {
     "crop": "seb",
-    "date": "2026-12-22",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "sirsa",
-    "max": 12000,
-    "min": 10000,
+    "max": 15000,
+    "min": 5000,
     "modal": 11000,
     "variety": "Other"
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-24",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "sirsa",
     "max": 2000,
-    "min": 800,
+    "min": 1300,
     "modal": 1600,
     "variety": "Other"
   },
@@ -50797,7 +46477,7 @@ MB.varietyPrices = [
   {
     "crop": "adrak",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "sonepat",
     "max": 8000,
@@ -50885,7 +46565,7 @@ MB.varietyPrices = [
   {
     "crop": "kela",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Medium",
     "mandi": "sonepat",
     "max": 3495,
@@ -50973,7 +46653,7 @@ MB.varietyPrices = [
   {
     "crop": "tamatar",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "sonepat",
     "max": 3500,
@@ -51148,13 +46828,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "aalu",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Medium",
     "mandi": "tarori",
     "max": 1200,
     "min": 1000,
-    "modal": 1100,
+    "modal": 1200,
     "variety": "Other"
   },
   {
@@ -51170,13 +46850,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "kela",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "Medium",
     "mandi": "tarori",
     "max": 2500,
     "min": 2000,
-    "modal": 2500,
+    "modal": 2200,
     "variety": "Other"
   },
   {
@@ -51269,8 +46949,8 @@ MB.varietyPrices = [
   },
   {
     "crop": "tamatar",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "Medium",
     "mandi": "tarori",
     "max": 2000,
@@ -51325,7 +47005,7 @@ MB.varietyPrices = [
   {
     "crop": "aalu",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "Non-FAQ",
     "mandi": "ujjain",
     "max": 1167,
@@ -51401,13 +47081,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "gehun",
-    "date": "2026-12-25",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "ujjain",
-    "max": 2500,
+    "max": 2505,
     "min": 2500,
-    "modal": 2500,
+    "modal": 2505,
     "variety": "Wheat"
   },
   {
@@ -51500,13 +47180,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "pyaz",
-    "date": "2026-12-25",
+    "date": "2026-12-26",
     "fresh": true,
     "grade": "FAQ",
     "mandi": "ujjain",
-    "max": 1455,
-    "min": 650,
-    "modal": 1455,
+    "max": 1490,
+    "min": 551,
+    "modal": 1490,
     "variety": "Onion"
   },
   {
@@ -51578,7 +47258,7 @@ MB.varietyPrices = [
   {
     "crop": "soyabean",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "ujjain",
     "max": 6500,
@@ -51666,7 +47346,7 @@ MB.varietyPrices = [
   {
     "crop": "isabgol",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "unjha",
     "max": 18825,
@@ -51676,13 +47356,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "jeera",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "unjha",
-    "max": 28605,
-    "min": 22625,
-    "modal": 24625,
+    "max": 25250,
+    "min": 20300,
+    "modal": 24350,
     "variety": "Cummin Seed(Jeera)"
   },
   {
@@ -51720,13 +47400,13 @@ MB.varietyPrices = [
   },
   {
     "crop": "saunf",
-    "date": "2026-12-23",
-    "fresh": false,
+    "date": "2026-12-26",
+    "fresh": true,
     "grade": "FAQ",
     "mandi": "unjha",
-    "max": 18000,
-    "min": 11055,
-    "modal": 14500,
+    "max": 32000,
+    "min": 11500,
+    "modal": 15500,
     "variety": "Soanf"
   },
   {
@@ -51743,7 +47423,7 @@ MB.varietyPrices = [
   {
     "crop": "til",
     "date": "2026-12-25",
-    "fresh": true,
+    "fresh": false,
     "grade": "FAQ",
     "mandi": "unjha",
     "max": 13850,
@@ -51755,11 +47435,6 @@ MB.varietyPrices = [
 
 MB.cropModalHistory = {
   "aalu": [
-    {
-      "date": "2026-12-16",
-      "mandis": 16,
-      "modal": 900
-    },
     {
       "date": "2026-12-17",
       "mandis": 13,
@@ -51804,14 +47479,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 10,
       "modal": 912
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 4,
+      "modal": 782
     }
   ],
   "adrak": [
-    {
-      "date": "2026-12-16",
-      "mandis": 4,
-      "modal": 5428
-    },
     {
       "date": "2026-12-17",
       "mandis": 5,
@@ -51856,14 +47531,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 6,
       "modal": 6282
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 5435
     }
   ],
   "alsi": [
-    {
-      "date": "2026-12-03",
-      "mandis": 1,
-      "modal": 9451
-    },
     {
       "date": "2026-12-12",
       "mandis": 1,
@@ -51908,14 +47583,14 @@ MB.cropModalHistory = {
       "date": "2026-12-24",
       "mandis": 2,
       "modal": 9000
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 8700
     }
   ],
   "amrood": [
-    {
-      "date": "2026-12-16",
-      "mandis": 6,
-      "modal": 3000
-    },
     {
       "date": "2026-12-17",
       "mandis": 4,
@@ -51960,6 +47635,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 1,
       "modal": 3750
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 3250
     }
   ],
   "anar": [
@@ -52016,11 +47696,6 @@ MB.cropModalHistory = {
   ],
   "arandi": [
     {
-      "date": "2026-12-12",
-      "mandis": 1,
-      "modal": 7505
-    },
-    {
       "date": "2026-12-16",
       "mandis": 5,
       "modal": 7550
@@ -52064,6 +47739,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 5,
       "modal": 7675
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 7500
     }
   ],
   "arhar": [
@@ -52172,11 +47852,6 @@ MB.cropModalHistory = {
   ],
   "bajra": [
     {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 2562
-    },
-    {
       "date": "2026-12-16",
       "mandis": 9,
       "modal": 2625
@@ -52220,14 +47895,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 7,
       "modal": 2690
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 2387
     }
   ],
   "chana": [
-    {
-      "date": "2026-12-12",
-      "mandis": 4,
-      "modal": 7170
-    },
     {
       "date": "2026-12-16",
       "mandis": 11,
@@ -52272,14 +47947,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 3,
       "modal": 7225
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 6962
     }
   ],
   "dhan": [
-    {
-      "date": "2026-12-16",
-      "mandis": 6,
-      "modal": 3750
-    },
     {
       "date": "2026-12-17",
       "mandis": 5,
@@ -52324,14 +47999,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 1,
       "modal": 4621
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 3400
     }
   ],
   "dhaniya": [
-    {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 13600
-    },
     {
       "date": "2026-12-16",
       "mandis": 4,
@@ -52376,14 +48051,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 2,
       "modal": 11466
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 10500
     }
   ],
   "gehun": [
-    {
-      "date": "2026-12-16",
-      "mandis": 16,
-      "modal": 2988
-    },
     {
       "date": "2026-12-17",
       "mandis": 8,
@@ -52428,14 +48103,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 10,
       "modal": 2808
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 5,
+      "modal": 3000
     }
   ],
   "gwar": [
-    {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 5508
-    },
     {
       "date": "2026-12-16",
       "mandis": 3,
@@ -52480,6 +48155,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 4,
       "modal": 7474
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 7124
     }
   ],
   "gwarphali": [
@@ -52588,11 +48268,6 @@ MB.cropModalHistory = {
   ],
   "hara-dhaniya": [
     {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 1988
-    },
-    {
       "date": "2026-12-16",
       "mandis": 7,
       "modal": 2800
@@ -52636,14 +48311,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 3,
       "modal": 1800
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 1800
     }
   ],
   "hara-matar": [
-    {
-      "date": "2026-12-16",
-      "mandis": 7,
-      "modal": 3642
-    },
     {
       "date": "2026-12-17",
       "mandis": 3,
@@ -52686,6 +48361,11 @@ MB.cropModalHistory = {
     },
     {
       "date": "2026-12-25",
+      "mandis": 3,
+      "modal": 3300
+    },
+    {
+      "date": "2026-12-26",
       "mandis": 3,
       "modal": 3300
     }
@@ -52744,11 +48424,6 @@ MB.cropModalHistory = {
   ],
   "hari-mirch": [
     {
-      "date": "2026-12-16",
-      "mandis": 7,
-      "modal": 2280
-    },
-    {
       "date": "2026-12-17",
       "mandis": 6,
       "modal": 2750
@@ -52792,6 +48467,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 6,
       "modal": 2300
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 5,
+      "modal": 3000
     }
   ],
   "isabgol": [
@@ -52900,11 +48580,6 @@ MB.cropModalHistory = {
   ],
   "jeera": [
     {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 23700
-    },
-    {
       "date": "2026-12-16",
       "mandis": 6,
       "modal": 23950
@@ -52948,14 +48623,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 3,
       "modal": 23250
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 3,
+      "modal": 23555
     }
   ],
   "jowar": [
-    {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 5230
-    },
     {
       "date": "2026-12-16",
       "mandis": 5,
@@ -53000,6 +48675,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 4,
       "modal": 4552
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 7000
     }
   ],
   "kalonji": [
@@ -53056,11 +48736,6 @@ MB.cropModalHistory = {
   ],
   "kapas": [
     {
-      "date": "2026-12-12",
-      "mandis": 1,
-      "modal": 9550
-    },
-    {
       "date": "2026-12-16",
       "mandis": 5,
       "modal": 9325
@@ -53104,14 +48779,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 5,
       "modal": 9550
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 9688
     }
   ],
   "kela": [
-    {
-      "date": "2026-12-16",
-      "mandis": 6,
-      "modal": 2750
-    },
     {
       "date": "2026-12-17",
       "mandis": 5,
@@ -53156,14 +48831,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 4,
       "modal": 2950
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 3,
+      "modal": 2200
     }
   ],
   "lahsun": [
-    {
-      "date": "2026-12-12",
-      "mandis": 4,
-      "modal": 9450
-    },
     {
       "date": "2026-12-16",
       "mandis": 11,
@@ -53208,14 +48883,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 4,
       "modal": 8550
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 4,
+      "modal": 7750
     }
   ],
   "makka": [
-    {
-      "date": "2026-12-12",
-      "mandis": 3,
-      "modal": 2699
-    },
     {
       "date": "2026-12-16",
       "mandis": 9,
@@ -53260,6 +48935,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 4,
       "modal": 2710
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 2726
     }
   ],
   "masoor": [
@@ -53338,11 +49018,6 @@ MB.cropModalHistory = {
   ],
   "methi": [
     {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 7625
-    },
-    {
       "date": "2026-12-16",
       "mandis": 7,
       "modal": 7200
@@ -53386,14 +49061,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 1,
       "modal": 7250
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 6625
     }
   ],
   "mirch": [
-    {
-      "date": "2026-12-12",
-      "mandis": 1,
-      "modal": 26000
-    },
     {
       "date": "2026-12-16",
       "mandis": 5,
@@ -53438,14 +49113,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 3,
       "modal": 16300
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 22500
     }
   ],
   "moong": [
-    {
-      "date": "2026-12-12",
-      "mandis": 1,
-      "modal": 8220
-    },
     {
       "date": "2026-12-16",
       "mandis": 7,
@@ -53490,14 +49165,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 6,
       "modal": 7938
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 8525
     }
   ],
   "moongphali": [
-    {
-      "date": "2026-12-12",
-      "mandis": 2,
-      "modal": 7140
-    },
     {
       "date": "2026-12-16",
       "mandis": 6,
@@ -53542,6 +49217,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 5,
       "modal": 7678
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 8400
     }
   ],
   "moth": [
@@ -53572,11 +49252,6 @@ MB.cropModalHistory = {
     }
   ],
   "pyaz": [
-    {
-      "date": "2026-12-16",
-      "mandis": 14,
-      "modal": 2094
-    },
     {
       "date": "2026-12-17",
       "mandis": 15,
@@ -53621,14 +49296,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 7,
       "modal": 1652
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 4,
+      "modal": 2050
     }
   ],
   "rice": [
-    {
-      "date": "2026-10-06",
-      "mandis": 4,
-      "modal": 4729
-    },
     {
       "date": "2026-10-07",
       "mandis": 4,
@@ -53673,14 +49348,14 @@ MB.cropModalHistory = {
       "date": "2026-12-23",
       "mandis": 1,
       "modal": 2500
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 6000
     }
   ],
   "sarson": [
-    {
-      "date": "2026-12-12",
-      "mandis": 3,
-      "modal": 8250
-    },
     {
       "date": "2026-12-16",
       "mandis": 14,
@@ -53725,14 +49400,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 4,
       "modal": 8025
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 3,
+      "modal": 8050
     }
   ],
   "saunf": [
-    {
-      "date": "2026-10-17",
-      "mandis": 2,
-      "modal": 12438
-    },
     {
       "date": "2026-11-03",
       "mandis": 1,
@@ -53777,14 +49452,14 @@ MB.cropModalHistory = {
       "date": "2026-12-24",
       "mandis": 2,
       "modal": 11775
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 13925
     }
   ],
   "seb": [
-    {
-      "date": "2026-12-16",
-      "mandis": 8,
-      "modal": 8000
-    },
     {
       "date": "2026-12-17",
       "mandis": 6,
@@ -53829,14 +49504,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 3,
       "modal": 10650
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 2,
+      "modal": 9250
     }
   ],
   "soyabean": [
-    {
-      "date": "2026-12-12",
-      "mandis": 4,
-      "modal": 7162
-    },
     {
       "date": "2026-12-16",
       "mandis": 11,
@@ -53881,6 +49556,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 5,
       "modal": 7210
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 3,
+      "modal": 7250
     }
   ],
   "sua": [
@@ -53937,11 +49617,6 @@ MB.cropModalHistory = {
   ],
   "tamatar": [
     {
-      "date": "2026-12-16",
-      "mandis": 14,
-      "modal": 1550
-    },
-    {
       "date": "2026-12-17",
       "mandis": 10,
       "modal": 1255
@@ -53985,14 +49660,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 9,
       "modal": 1500
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 9,
+      "modal": 1500
     }
   ],
   "til": [
-    {
-      "date": "2026-12-12",
-      "mandis": 1,
-      "modal": 14050
-    },
     {
       "date": "2026-12-16",
       "mandis": 7,
@@ -54037,14 +49712,14 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 7,
       "modal": 13850
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 3,
+      "modal": 14200
     }
   ],
   "urad": [
-    {
-      "date": "2026-12-12",
-      "mandis": 3,
-      "modal": 8725
-    },
     {
       "date": "2026-12-16",
       "mandis": 11,
@@ -54089,6 +49764,11 @@ MB.cropModalHistory = {
       "date": "2026-12-25",
       "mandis": 5,
       "modal": 8600
+    },
+    {
+      "date": "2026-12-26",
+      "mandis": 1,
+      "modal": 8375
     }
   ]
 };
